@@ -39,6 +39,11 @@ on:
 permissions:
     contents: read
 
+# A newer push to a pull request cancels its older run; runs on main never cancel.
+concurrency:
+    group: ${{ github.repository }}-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+    cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
     lint:
         name: Content, prose, and registry checks
