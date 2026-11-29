@@ -95,6 +95,14 @@ function shell(run, env = {}) {
     return spawnSync("bash", ["-e", "-o", "pipefail", "-c", run], { env: { ...localEnv, ...env } })
         .status;
 }
+function isHooksOnly(job) {
+    const steps = job.steps ?? [];
+    return (
+        steps.length === 2 &&
+        steps[0].uses?.split("@")[0] === "actions/checkout" &&
+        steps[1].uses?.split("@")[0] === "HeroicLands/.github/actions/githooks"
+    );
+}
 const requiredJobs = Object.entries(jobs).filter(([id, job]) =>
     spec.required.includes(`${workflow.name} / ${job.name ?? id} (pull_request)`),
 );
@@ -140,7 +148,8 @@ test("every expensive job or step skips WIP while ready and non-PR work remains 
         if (!Object.hasOwn(current.on ?? {}, "pull_request")) continue;
         for (const job of Object.values(current.jobs ?? {}))
             if (
-                ["build", "ubuntu-vm"].includes(job["runs-on"]) ||
+                job["runs-on"] === "build" ||
+                (job["runs-on"] === "ubuntu-vm" && !isHooksOnly(job)) ||
                 /\/workflows\/e2e-full\.yml@/.test(job.uses ?? "")
             )
                 if (!heavy.includes(job)) heavy.push(job);
@@ -164,6 +173,12 @@ test("every expensive job or step skips WIP while ready and non-PR work remains 
             );
         }
     }
+});
+test("canonical hooks run on WIP and only the two-step hooks job is exempt", () => {
+    const job = jobs.githooks;
+    assert.ok(isHooksOnly(job));
+    assert.equal(enabled(job, "WIP: work"), true);
+    assert.equal(isHooksOnly({ ...job, steps: [...job.steps, { run: "npm run build" }] }), false);
 });
 test("light checks, attribution and changeset review remain independent on WIP", () => {
     const light = Object.values(workflows)
