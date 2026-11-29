@@ -38,9 +38,10 @@ request.
    `<type>/<issue_#>_<short-kebab-summary>`—e.g. `feat/12_western-kingdoms`,
    `bug/19_dead-deity-link`. Issue-free housekeeping is `chore/<slug>`.
 
-   **Git refuses a commit on `main`.** Hooks in `.githooks/`—`pre-commit`
-   and `pre-merge-commit`—decline it, so the mistake surfaces before the
-   commit exists rather than at push time. `npm install` activates them. To
+   **Git refuses a commit on `main`.** The hooks in `.githooks/`
+   decline it, and refuse assistant-attribution trailers in commit messages,
+   so the mistake surfaces before the commit exists. `npm ci`
+   activates them through `prepare`, which sets `core.hooksPath`. To
    commit on `main` anyway, `git commit --no-verify`; to opt this checkout out
    entirely, `git config hooks.allowCommitOnMain true`.
 

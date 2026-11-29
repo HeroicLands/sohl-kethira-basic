@@ -45,6 +45,13 @@ concurrency:
     cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+    githooks:
+        name: Canonical git hooks
+        runs-on: ubuntu-vm
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+            - uses: HeroicLands/.github/actions/githooks@028cfaa520b588cae334f046d3530947a499fae3
+
     lint:
         name: Content, prose, and registry checks
         runs-on: lint

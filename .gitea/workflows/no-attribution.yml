@@ -5,9 +5,8 @@ name: No Attribution
 # of a line live in the shared action every HeroicLands repository calls; this
 # repository carried its own copy of all three until HeroicLands/.github#3.
 #
-# The local .githooks/commit-msg hook enforces the same pattern before a commit
-# is written. A git hook runs from a developer's own checkout, so it cannot move
-# into the action — those two are the pair to keep in sync, and the only pair.
+# The local .githooks/commit-msg hook gives the same feedback before a commit
+# is written.
 
 on:
     pull_request:
