@@ -9,17 +9,17 @@ data:
   templatePriority: 1
   archetypes: [warrior]
   gender: none
-  age: 27
-  born: 692.188
+  age: 28
+  born: 691.188
   height: 6' 4"
   weight: 215 lbs
-  frame: medium
+  frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: brown
-    skin_color: pale
-    complexion: [clear]
-    extra_features: []
+    eye_color: grey
+    hair_color: black
+    skin_color: olive
+    complexion: [scarred]
+    extra_features: [a deep ragged scar across the left cheek]
   packFolder: characters
   pack: characters
 sohl:
@@ -438,7 +438,7 @@ Lost my home, my family, a long time ago. You could say I’ve been looking for 
 
 |                    |             |
 | ------------------ | ----------- |
-| **Birthdate**      | 8 Azúra 692 |
+| **Birthdate**      | 8 Azúra 691 |
 | **Birthplace**     | Palíthanè   |
 | **Sibling Rank**   | 4 of 7      |
 | **Medical Traits** | None        |

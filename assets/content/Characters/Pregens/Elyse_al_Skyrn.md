@@ -9,15 +9,15 @@ data:
   templatePriority: 1
   archetypes: [healer, guildsperson]
   gender: none
-  age: 26
-  born: 693.325
+  age: 27
+  born: 692.325
   height: 5' 6"
   weight: 130 lbs
-  frame: medium
+  frame: light
   appearance:
-    eye_color: brown
-    hair_color: brown
-    skin_color: pale
+    eye_color: blue
+    hair_color: auburn
+    skin_color: fair
     complexion: [clear]
     extra_features: []
   packFolder: characters
@@ -445,7 +445,7 @@ Why a healer would join a mercenary band, you might ask? It’s simple, really�
 
 |                    |              |
 | ------------------ | ------------ |
-| **Birthdate**      | 25 Návek 693 |
+| **Birthdate**      | 25 Návek 692 |
 | **Birthplace**     | Palíthanè    |
 | **Sibling Rank**   | 2 of 5       |
 | **Medical Traits** | None         |
