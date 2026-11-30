@@ -1,5 +1,11 @@
 # sohl-kethira-basic
 
+## 0.6.1
+
+**Characters**
+
+- Elýsè and Kôris show consistent ages, builds, skin, hair and eye colors in their character data and Appearance tables.
+
 ## 0.6.0
 
 ### Minor Changes
