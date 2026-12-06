@@ -44,7 +44,7 @@ permissions:
 
 jobs:
     deploy:
-        uses: HeroicLands/.github/.gitea/workflows/deploy-package-site.yml@e6ae1e7736d7e5857b15d3442b05b2312d0a18f9 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-package-site.yml@ec7db96e1f245ab989cc1e429ceec78db36bd614 # main
         with:
             # Not derived from the package name: renaming a live Pages project
             # to fit a convention would break its deployment history.
