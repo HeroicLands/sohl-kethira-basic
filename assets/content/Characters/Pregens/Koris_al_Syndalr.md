@@ -63,7 +63,7 @@ sohl:
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt, system: {levelBase: 0, charges: {value: 0, max: 0}}}
     - {model: mystery-hirin}
     - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 33}}
@@ -76,20 +76,20 @@ sohl:
     - {model: skill-emhlen, system: {masteryLevelBase: 18}}
     - {model: skill-kantal, system: {masteryLevelBase: 27}}
     - {model: skill-palithaner, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-armorgear-ctrsr}
-    - {model: sohl-sohl-armorgear-cswd}
-    - {model: sohl-sohl-armorgear-cstnc}
-    - {model: sohl-sohl-armorgear-rhcboot}
-    - {model: sohl-sohl-armorgear-rhgntl}
-    - {model: sohl-sohl-armorgear-sbyrn}
-    - {model: sohl-sohl-armorgear-pcap}
-    - {model: sohl-sohl-armorgear-pstnc}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-containergear-bpchmd}
+    - {model: armorgear-ctrsr}
+    - {model: armorgear-cswd}
+    - {model: armorgear-cstnc}
+    - {model: armorgear-rhcboot}
+    - {model: armorgear-rhgntl}
+    - {model: armorgear-sbyrn}
+    - {model: armorgear-pcap}
+    - {model: armorgear-pstnc}
+    - {model: armorgear-plhhelm}
+    - {model: weapongear-rndsh}
+    - {model: weapongear-baxe}
+    - {model: weapongear-dgr}
+    - {model: containergear-backpk}
+    - {model: containergear-bpchmd}
   system:
     body:
       structure:

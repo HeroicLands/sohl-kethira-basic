@@ -63,7 +63,7 @@ sohl:
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 70}}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt, system: {levelBase: 0, charges: {value: 0, max: 0}}}
     - {model: mystery-angberelius}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 12}}
@@ -79,22 +79,22 @@ sohl:
     - {model: skill-emhlen, system: {masteryLevelBase: 39}}
     - {model: skill-kantal, system: {masteryLevelBase: 52}}
     - {model: skill-lakise, system: {masteryLevelBase: 13}}
-    - {model: sohl-sohl-armorgear-ctrsr}
-    - {model: sohl-sohl-armorgear-cstnc}
-    - {model: sohl-sohl-armorgear-rhkboot}
-    - {model: sohl-sohl-armorgear-rhgntl}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-pcap}
-    - {model: sohl-sohl-armorgear-pcoat}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-lbw100}
-    - {model: sohl-sohl-containergear-bpchmd}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-projectilegear-arwhbrd, system: {quantity: 12}}
+    - {model: armorgear-ctrsr}
+    - {model: armorgear-cstnc}
+    - {model: armorgear-rhkboot}
+    - {model: armorgear-rhgntl}
+    - {model: armorgear-mbyr}
+    - {model: armorgear-pcap}
+    - {model: armorgear-pcoat}
+    - {model: armorgear-pl34hlm}
+    - {model: weapongear-rndsh}
+    - {model: weapongear-brdswd}
+    - {model: weapongear-dgr}
+    - {model: weapongear-lbw100}
+    - {model: containergear-bpchmd}
+    - {model: containergear-backpk}
+    - {model: containergear-quiversmsh}
+    - {model: projectilegear-arwhbrd, system: {quantity: 12}}
     - {model: affiliation-larani}
   system:
     body:

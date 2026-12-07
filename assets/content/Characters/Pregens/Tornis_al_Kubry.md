@@ -63,7 +63,7 @@ sohl:
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt, system: {levelBase: 0, charges: {value: 0, max: 0}}}
     - {model: mystery-ulandusaralius}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 15}}
@@ -76,24 +76,24 @@ sohl:
     - {model: skill-kantal, system: {masteryLevelBase: 52}}
     - {model: skill-lakise, system: {masteryLevelBase: 13}}
     - {model: skill-larani, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wscoat}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-rhcboot}
-    - {model: sohl-sohl-armorgear-pvest}
-    - {model: sohl-sohl-armorgear-ltglove}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-taburi, name: Tabûri 1, system: {shortcode: Taburi1}}
-    - {model: sohl-sohl-weapongear-taburi, name: Tabûri 2, system: {shortcode: Taburi2}}
-    - {model: sohl-sohl-weapongear-taburi, name: Tabûri 3, system: {shortcode: Taburi3}}
-    - {model: sohl-sohl-weapongear-taburi, name: Tabûri 4, system: {shortcode: Taburi4}}
-    - {model: sohl-sohl-weapongear-lbw100}
-    - {model: sohl-sohl-projectilegear-arwlbrd, system: {quantity: 12}}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-containergear-bpchmd}
-    - {model: sohl-sohl-containergear-beltpouchl3}
+    - {model: armorgear-wleg}
+    - {model: armorgear-wscoat}
+    - {model: armorgear-wclk}
+    - {model: armorgear-rhcboot}
+    - {model: armorgear-pvest}
+    - {model: armorgear-ltglove}
+    - {model: weapongear-brdswd}
+    - {model: weapongear-dgr}
+    - {model: weapongear-taburi, name: Tabûri 1, system: {shortcode: Taburi1}}
+    - {model: weapongear-taburi, name: Tabûri 2, system: {shortcode: Taburi2}}
+    - {model: weapongear-taburi, name: Tabûri 3, system: {shortcode: Taburi3}}
+    - {model: weapongear-taburi, name: Tabûri 4, system: {shortcode: Taburi4}}
+    - {model: weapongear-lbw100}
+    - {model: projectilegear-arwlbrd, system: {quantity: 12}}
+    - {model: containergear-quiversmsh}
+    - {model: containergear-backpk}
+    - {model: containergear-bpchmd}
+    - {model: containergear-beltpouchl3}
     - {model: affiliation-larani}
   system:
     body:

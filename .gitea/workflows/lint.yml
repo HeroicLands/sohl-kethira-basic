@@ -116,6 +116,12 @@ jobs:
               if: ${{ !cancelled() }}
               run: node --test utils/wip-workflows.test.mjs
 
+            # Each Kethira item answers for one SoHL item address, and the
+            # content names the Kethira item.
+            - name: Check Kethira item addresses
+              if: ${{ !cancelled() }}
+              run: node --test utils/item-addresses.test.mjs
+
     build:
         name: Content pack compile
         if: ${{ !cancelled() }}

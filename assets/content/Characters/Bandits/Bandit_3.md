@@ -67,15 +67,15 @@ sohl:
     - {model: skill-peoni}
     - {model: mystery-masara}
     - {model: affiliation-peoni}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 1}}
-    - {model: sohl-sohl-armorgear-rhtunic}
-    - {model: sohl-sohl-armorgear-cshirt}
-    - {model: sohl-sohl-armorgear-ctrsr}
-    - {model: sohl-sohl-armorgear-rhshoe}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-rndsh}
+    - {model: miscgear-pence, system: {quantity: 1}}
+    - {model: armorgear-rhtunic}
+    - {model: armorgear-cshirt}
+    - {model: armorgear-ctrsr}
+    - {model: armorgear-rhshoe}
+    - {model: weapongear-haxe}
+    - {model: weapongear-rndsh}
   system:
     body:
       structure:

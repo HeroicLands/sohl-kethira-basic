@@ -95,6 +95,28 @@ Every script a person runs is listed here. Most are thin wrappers of one `packag
 | `npm run clean`                                  | `package-build clean`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Removes the build artifacts. [`clean`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-clean)                                                                                                                                                                                                                                                                                                                                                           |
 | `npm run distclean`                              | `package-build clean --distclean`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Removes the build artifacts and `node_modules`, for a from-scratch install. [`clean`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-clean)                                                                                                                                                                                                                                                                                                            |
 
+## Kethira items
+
+The gear the characters carry (armor, clothing, weapons, projectiles, containers
+and coin) and the Alchemy and Fate mystical abilities are this package's own
+items. Each is a note under `assets/content/` that declares its `type` and
+`shortcode`; its `data.kind` says what sort of item it is, and its `data.pack`
+places it in the **Gear** or **Mysteries** compendium. A character names one by its local address, `<type>-<shortcode>`,
+such as `weapongear-haxe`. Attributes and standard skills belong to SoHL and
+keep their `sohl-sohl-` addresses.
+
+An item's mechanics and values come from SoHL's content for the item of the same
+type and shortcode, which was developed from the HârnMaster books. A
+byte-for-byte comparison of each note's `sohl:` block with its SoHL source note
+keeps them faithful. An item's `description` stays one spare line, with no rules text from the book and
+no paraphrase of it.
+
+`utils/item-addresses.json` pairs each of these items with the SoHL item address
+of the same type and shortcode, which SoHL does not ship. `node --test
+utils/item-addresses.test.mjs` fails when an item is missing, when the content
+names a SoHL gear or mystical-ability address, mapped or not, or when it names a
+local item that does not exist.
+
 ## Prohibited content
 
 Under no circumstances commit material that the Fan Material Guidelines do not

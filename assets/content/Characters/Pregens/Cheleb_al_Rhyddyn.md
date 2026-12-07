@@ -63,7 +63,7 @@ sohl:
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt, system: {levelBase: 0, charges: {value: 0, max: 0}}}
     - {model: mystery-nadai}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 64}}
@@ -79,16 +79,16 @@ sohl:
     - {model: skill-harnic, system: {masteryLevelBase: 22}}
     - {model: skill-cultcovenant, system: {masteryLevelBase: 12}}
     - {model: affiliation-cultcovenant}
-    - {model: sohl-sohl-armorgear-cshirt}
-    - {model: sohl-sohl-armorgear-cbrch}
-    - {model: sohl-sohl-armorgear-cswd}
-    - {model: sohl-sohl-armorgear-rhcboot}
-    - {model: sohl-sohl-armorgear-bclk}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-lbw100}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-projectilegear-arwhbrd, system: {quantity: 12}}
+    - {model: armorgear-cshirt}
+    - {model: armorgear-cbrch}
+    - {model: armorgear-cswd}
+    - {model: armorgear-rhcboot}
+    - {model: armorgear-bclk}
+    - {model: weapongear-dgr}
+    - {model: weapongear-lbw100}
+    - {model: containergear-backpk}
+    - {model: containergear-quiversmsh}
+    - {model: projectilegear-arwhbrd, system: {quantity: 12}}
   system:
     body:
       structure:

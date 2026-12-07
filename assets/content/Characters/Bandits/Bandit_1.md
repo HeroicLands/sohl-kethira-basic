@@ -65,17 +65,17 @@ sohl:
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 11}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 50}}
     - {model: skill-peoni}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt}
     - {model: mystery-ulandus}
     - {model: affiliation-peoni}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 18}}
-    - {model: sohl-sohl-armorgear-rhtunic}
-    - {model: sohl-sohl-armorgear-cshirt}
-    - {model: sohl-sohl-armorgear-ctrsr}
-    - {model: sohl-sohl-armorgear-rhshoe}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-rndsh}
+    - {model: miscgear-pence, system: {quantity: 18}}
+    - {model: armorgear-rhtunic}
+    - {model: armorgear-cshirt}
+    - {model: armorgear-ctrsr}
+    - {model: armorgear-rhshoe}
+    - {model: weapongear-haxe}
+    - {model: weapongear-rndsh}
   system:
     body:
       structure:

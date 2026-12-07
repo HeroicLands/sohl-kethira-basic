@@ -62,9 +62,9 @@ sohl:
     - {model: sohl-sohl-skill-dge}
     - {model: sohl-sohl-skill-archery}
     - {model: sohl-sohl-skill-thro}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt}
-    - {model: sohl-sohl-miscgear-pence}
+    - {model: miscgear-pence}
   system:
     body:
       structure:

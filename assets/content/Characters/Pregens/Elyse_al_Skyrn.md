@@ -63,7 +63,7 @@ sohl:
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-mysticalability-fate}
+    - {model: mysticalability-fate}
     - {model: mysticalability-sprt, system: {levelBase: 0, charges: {value: 0, max: 0}}}
     - {model: mystery-masara}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 26}}
@@ -71,7 +71,7 @@ sohl:
     - {model: sohl-sohl-skill-mnrl, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 80}}
+    - {model: mysticalability-alch, system: {masteryLevelBase: 80}}
     - {model: skill-palithaner, system: {masteryLevelBase: 60}}
     - {model: skill-trierzi, system: {masteryLevelBase: 36}}
     - {model: skill-emelan, system: {masteryLevelBase: 60}}
@@ -83,20 +83,20 @@ sohl:
     - {model: sohl-sohl-skill-script, system: {masteryLevelBase: 42}}
     - {model: skill-saveknor, system: {masteryLevelBase: 12}}
     - {model: affiliation-saveknor}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - model: sohl-sohl-miscgear-gldcrwn
+    - {model: containergear-beltpouchl3}
+    - model: miscgear-gldcrwn
       system: {quantity: 2, note: One gold crown in secret compartment in heel of each boot}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wcap}
-    - {model: sohl-sohl-armorgear-lskirt}
-    - {model: sohl-sohl-armorgear-lstnc}
-    - {model: sohl-sohl-armorgear-pvest}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-armorgear-rhcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-containergear-bpchmd}
+    - {model: armorgear-wleg}
+    - {model: armorgear-wcap}
+    - {model: armorgear-lskirt}
+    - {model: armorgear-lstnc}
+    - {model: armorgear-pvest}
+    - {model: armorgear-wclk}
+    - {model: armorgear-wcowl}
+    - {model: armorgear-rhcboot}
+    - {model: weapongear-dgr}
+    - {model: containergear-backpk}
+    - {model: containergear-bpchmd}
   system:
     body:
       structure:

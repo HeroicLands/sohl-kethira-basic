@@ -10,7 +10,12 @@ HârnWorld setting for HârnMaster Kethira.
 **NOTE**: This module provides the basic skills, spells, sunsigns, gods, etc., that are part of the
 HârnWorld setting. However, none of the documentation of any of those items are included herein. In order
 to effectively play using this module, you will need to purchase the
-[HarnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF, availabe from Kelestia.com.
+[HarnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF, available from Kelestia.com.
+
+The **Gear** compendium holds the armor, clothing, weapons, projectiles, containers and coin
+the pregenerated characters carry, and the **Mysteries** compendium holds the mystical
+abilities, Alchemy and Fate among them. Drag an item from either compendium onto a character
+sheet to give it to that character.
 
 # Credits
 

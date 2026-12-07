@@ -29,19 +29,19 @@ relationships:
 
 itemBuilders: sohl
 
-# Neither Item pack is `default: true`, deliberately: with several packs of a
-# type and no default, a note declaring no `pack:` routes nowhere and fails the
-# build naming the note, rather than being silently absorbed into the wrong
+# No Item pack is `default: true`, deliberately: with several packs of a type
+# and no default, a note declaring no `pack:` routes nowhere and fails the build
+# naming the note, rather than being silently absorbed into the wrong
 # compendium.
 #
 # This list orders for a reader, not for the compiler — the build derives
-# compile order from what each pass reads. It currently yields
-# `characteristics, mysteries, journals, characters`, the sequence Foundry
-# lists the compendiums in: the two reference packs, then the journal entries
-# a being's prose compiles into, then the actors that carry them.
+# compile order from what each pass reads: the reference packs, the gear the
+# characters carry, then the journal entries a being's prose compiles into,
+# then the actors that carry them.
 packs:
     - { name: characteristics, label: Characteristics, type: Item }
     - { name: mysteries, label: Mysteries, type: Item }
+    - { name: gear, label: Gear, type: Item }
     - { name: journals, label: Journals, type: JournalEntry }
     - { name: characters, label: Characters, type: Actor }
 
@@ -133,5 +133,6 @@ packageBuild:
                   - journals
                   - characteristics
                   - mysteries
+                  - gear
         flags:
             allowBugReporter: true
