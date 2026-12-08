@@ -15,7 +15,7 @@ data:
   weight: 215 lbs
   frame: heavy
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: black
     skin_color: olive
     complexion: [scarred]
