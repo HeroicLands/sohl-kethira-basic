@@ -2,7 +2,7 @@
 "sohl-kethira-basic": patch
 ---
 
-**Items**
+**Compendiums**
 
 - A new Gear compendium holds the armor, clothing, weapons, arrows, containers and coin the pregenerated characters and bandits carry.
 - The Mysteries compendium adds the Alchemy and Fate mystical abilities.
