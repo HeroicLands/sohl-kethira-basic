@@ -4,18 +4,18 @@
  */
 
 /**
- * Reads SoHL's gear catalog at the release Kethira's gear is adapted from,
- * out of a git repository holding that commit. `SOHL_SOURCE` names the
- * repository and defaults to `build/sohl-source`; a SoHL checkout works as well
- * as the shallow fetch `fetchCommands` prints.
+ * Reads SoHL's gear catalog at the commit Kethira's gear is adapted from, out of
+ * a git repository holding that commit. `SOHL_SOURCE` names the repository and
+ * defaults to `build/sohl-source`; a SoHL checkout works as well as the shallow
+ * fetch `fetchCommands` prints.
  */
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 
 const yaml = createRequire(import.meta.resolve("@heroiclands/package-build/package.json"))("yaml");
 
-/** The commit SoHL's `v0.8.8` tag names. */
-export const SOURCE_COMMIT = "c90a4df94a9c0753e30ca538a1417cab6c62406c";
+/** The SoHL commit Kethira's gear catalog is adapted from. */
+export const SOURCE_COMMIT = "6cedb715bcff468d2f55cae6b6053bcf386fb3b7";
 
 /** The item types whose notes make up the gear catalog. */
 export const GEAR_TYPES = [
@@ -68,7 +68,7 @@ export function readSource() {
         git(["cat-file", "-e", `${SOURCE_COMMIT}^{commit}`]);
     } catch {
         throw new Error(
-            `${SOURCE_REPO}: does not hold SoHL commit ${SOURCE_COMMIT} (tag v0.8.8). ` +
+            `${SOURCE_REPO}: does not hold SoHL commit ${SOURCE_COMMIT}. ` +
                 `Set SOHL_SOURCE to a SoHL checkout, or fetch it:\n    ${fetchCommands.join("\n    ")}`,
         );
     }

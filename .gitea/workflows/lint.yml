@@ -123,13 +123,13 @@ jobs:
               if: ${{ !cancelled() }}
               run: node --test utils/item-addresses.test.mjs
 
-            # The gear imported from SoHL v0.8.8 is compared with that commit,
+            # The gear imported from SoHL is compared with SoHL commit 6cedb715bc,
             # fetched alone from the public mirror into `build/sohl-source`.
             - name: Fetch the SoHL gear source
               if: ${{ !cancelled() }}
               run: |
                   git init -q build/sohl-source
-                  git -C build/sohl-source fetch -q --depth 1 https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT.git c90a4df94a9c0753e30ca538a1417cab6c62406c
+                  git -C build/sohl-source fetch -q --depth 1 https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT.git 6cedb715bcff468d2f55cae6b6053bcf386fb3b7
 
             # Each imported gear note differs from its SoHL source only by the
             # import's changes.

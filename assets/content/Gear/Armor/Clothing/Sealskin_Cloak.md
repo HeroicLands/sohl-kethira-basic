@@ -1,0 +1,54 @@
+---
+shortcode: slscloak
+name: {full: Sealskin Cloak}
+type: armorgear
+description: "Waterproof seal-fur cloak; harsh-weather outer garment for seafarers."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
+  templatePriority: 0
+  packFolder: clothing
+  pack: gear
+sohl:
+  craft: {skill: hide, secondary: []}
+  kbcat: leather
+  armorType: Cloak
+  detailMaterial: Sealskin
+  system:
+    weightBase: 6.1
+    valueBase: 415
+    durabilityBase: 11
+    material: Leather
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+      facing:
+        - {location: thrxloc, side: back}
+        - {location: abdmnloc, side: back}
+        - {location: plvisloc, side: back}
+        - {location: lthghloc, side: back}
+        - {location: rthghloc, side: back}
+        - {location: lkneeloc, side: back}
+        - {location: rkneeloc, side: back}
+        - {location: lcalfloc, side: back}
+        - {location: rcalfloc, side: back}
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Waterproof seal-fur cloak; harsh-weather outer garment for seafarers.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

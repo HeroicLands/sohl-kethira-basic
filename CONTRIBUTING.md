@@ -92,7 +92,7 @@ Every script a person runs is listed here. Most are thin wrappers of one `packag
 | `npm run changeset:check`                        | `changeset status --since=origin/main`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Reports whether the branch carries the changeset it needs.                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `npm run changeset:version`                      | `changeset version && package-build changelog group && npm install --package-lock-only`                                                                                                                                                                                                                                                                                                                                                                                                                                   | Cuts a release: applies the pending changesets to the version and `CHANGELOG.md`, groups the changelog entries and refreshes the lockfile. Maintainers run it when releasing. [`changelog group`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-changelog-group)                                                                                                                                                                                      |
 | **Gear import**                                  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| `node utils/import-sohl-gear.mjs <folder>`       | `utils/import-sohl-gear.mjs`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Imports one folder of SoHL's v0.8.8 gear catalog as Kethira notes and address pairs. [Importing a gear folder](#importing-a-gear-folder)                                                                                                                                                                                                                                                                                                                                                      |
+| `node utils/import-sohl-gear.mjs <folder>`       | `utils/import-sohl-gear.mjs`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Imports one folder of SoHL's gear catalog as Kethira notes and address pairs. [Importing a gear folder](#importing-a-gear-folder)                                                                                                                                                                                                                                                                                                                                                             |
 | `node --test utils/sohl-gear.test.mjs`           | `node --test`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Fails when an imported gear note differs from its SoHL source beyond the import's changes. [Importing a gear folder](#importing-a-gear-folder)                                                                                                                                                                                                                                                                                                                                                |
 | **Clean**                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | `npm run clean`                                  | `package-build clean`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Removes the build artifacts. [`clean`](https://github.com/HeroicLands/package-build/blob/main/docs/commands.md#package-build-clean)                                                                                                                                                                                                                                                                                                                                                           |
@@ -111,7 +111,7 @@ standard skills belong to SoHL and keep their `sohl-sohl-` addresses.
 ### Adapted from Song of Heroic Lands
 
 The Gear items and the Alchemy and Fate mystical abilities in the Mysteries
-compendium are adapted from Song of Heroic Lands v0.8.8 content by Tom
+compendium are adapted from Song of Heroic Lands content by Tom
 Rodriguez, who licenses them to this package under its one license, CC
 BY-NC-SA 4.0. No note carries its own license or attribution marker; this
 section and the README's Credits state it for all of them.
@@ -123,8 +123,8 @@ paraphrase of it.
 
 ### Importing a gear folder
 
-`utils/import-sohl-gear.mjs` imports one folder of SoHL's v0.8.8 gear catalog,
-its folder introduction included:
+`utils/import-sohl-gear.mjs` imports one folder of SoHL's gear catalog, at SoHL commit
+`6cedb715bc`, its folder introduction included:
 
 ```sh
 node utils/import-sohl-gear.mjs Projectiles
@@ -149,25 +149,23 @@ import naming the note, and gets its kind added to the importer's table.
 `node --test utils/sohl-gear.test.mjs` compares every note whose type and
 shortcode match a note of the catalog with that source note, and fails on any
 difference beyond the import's changes. It also fails when a type it lists as
-imported in full is missing a note. The armor the pregenerated characters wear
-carries the armor grades of SoHL commit `6cedb715bcff468d2f55cae6b6053bcf386fb3b7`,
-a commit after v0.8.8; the test lists those notes by address with the
-`protectionBase` value that commit holds for each, and requires that line to
-equal it while every other line matches v0.8.8. The owner has not yet decided whether the remaining gear folders import from v0.8.8 or from the later commit 6cedb715bc; that question is open on the issue for this work.
+imported in full is missing a note. The source is SoHL commit
+`6cedb715bcff468d2f55cae6b6053bcf386fb3b7`; the test holds every imported note
+to it.
 
-The same test holds the Alchemy and Fate mystical abilities to their v0.8.8
-notes: `shortcode`, `type`, `subType`, `tags` and the whole `sohl:` block byte
+The same test holds the Alchemy and Fate mystical abilities to their
+notes at that commit: `shortcode`, `type`, `subType`, `tags` and the whole `sohl:` block byte
 for byte, `name` without the empty `aliases` list, and `data` with the prefixed
 `icon`, its `kind` first and `pack: mysteries` last. Their one-line
 `description` and body are this package's own.
 
-Both the importer and the test read SoHL at its v0.8.8 commit from the git
+Both the importer and the test read SoHL at that commit from the git
 repository `SOHL_SOURCE` names, `build/sohl-source` by default. Point
 `SOHL_SOURCE` at a SoHL checkout, or fetch that one commit:
 
 ```sh
 git init -q build/sohl-source
-git -C build/sohl-source fetch -q --depth 1 https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT.git c90a4df94a9c0753e30ca538a1417cab6c62406c
+git -C build/sohl-source fetch -q --depth 1 https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT.git 6cedb715bcff468d2f55cae6b6053bcf386fb3b7
 ```
 
 ### Item addresses

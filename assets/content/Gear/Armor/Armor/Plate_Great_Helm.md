@@ -1,0 +1,33 @@
+---
+shortcode: plgthlm
+name: {full: Plate Great Helm}
+type: armorgear
+description: "Fully enclosed steel helm; maximum head-and-face coverage for warriors."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-visoredhelm
+  templatePriority: 0
+  packFolder: armorarmor
+  pack: gear
+sohl:
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  kbcat: plate
+  armorType: Great Helm
+  detailMaterial: Plate
+  system:
+    weightBase: 6.8
+    valueBase: 180
+    durabilityBase: 14
+    material: Plate
+    locations:
+      flexible: []
+      rigid: [skullloc, jawloc, lcheekloc, rcheekloc, learloc, rearloc, mouthloc, noseloc, neckloc]
+    protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}
+    encumbrance: 0
+    perceptionPenaltyBase: -10
+---
+
+Fully enclosed steel helm; maximum head-and-face coverage for warriors.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

@@ -5,7 +5,8 @@
  */
 
 /**
- * Imports one folder of SoHL's v0.8.8 gear catalog as Kethira notes.
+ * Imports one folder of SoHL's gear catalog, at the last SoHL commit that carries
+ * gear, as Kethira notes.
  *
  *     node utils/import-sohl-gear.mjs <folder>
  *     node utils/import-sohl-gear.mjs --help
@@ -132,15 +133,15 @@ function localNotes(dir = "assets/content", found = new Map()) {
 
 const USAGE = `usage: node utils/import-sohl-gear.mjs <folder>
 
-Imports one folder of SoHL's v0.8.8 gear catalog as Kethira notes under
-assets/content/Gear/ and adds each item's address pair to ${MAP_FILE}.
+Imports one folder of SoHL's gear catalog (SoHL commit 6cedb715bc) as Kethira
+notes under assets/content/Gear/ and adds each item's address pair to ${MAP_FILE}.
 
   <folder>      a path under SoHL's assets/content/, such as Projectiles or
                 Misc_Gear/Food
   -h, --help    prints this text
 
 Environment:
-  SOHL_SOURCE   the git repository holding SoHL's v0.8.8 commit
+  SOHL_SOURCE   the git repository holding SoHL commit 6cedb715bc
                 (default: build/sohl-source)
 `;
 

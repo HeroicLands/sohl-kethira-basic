@@ -1,15 +1,195 @@
 [
     {
+        "from": "sohl-sohl-armorgear-bboot",
+        "to": "kethira-sohl-armorgear-bboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bbrch",
+        "to": "kethira-sohl-armorgear-bbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bcap",
+        "to": "kethira-sohl-armorgear-bcap"
+    },
+    {
         "from": "sohl-sohl-armorgear-bclk",
         "to": "kethira-sohl-armorgear-bclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bcoat",
+        "to": "kethira-sohl-armorgear-bcoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bcowl",
+        "to": "kethira-sohl-armorgear-bcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bglv",
+        "to": "kethira-sohl-armorgear-bglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bhat",
+        "to": "kethira-sohl-armorgear-bhat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bleg",
+        "to": "kethira-sohl-armorgear-bleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bmntl",
+        "to": "kethira-sohl-armorgear-bmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-brobe",
+        "to": "kethira-sohl-armorgear-brobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bscoat",
+        "to": "kethira-sohl-armorgear-bscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bshirt",
+        "to": "kethira-sohl-armorgear-bshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bskirt",
+        "to": "kethira-sohl-armorgear-bskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bstnc",
+        "to": "kethira-sohl-armorgear-bstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bswd",
+        "to": "kethira-sohl-armorgear-bswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-btrsr",
+        "to": "kethira-sohl-armorgear-btrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-btunic",
+        "to": "kethira-sohl-armorgear-btunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvcap",
+        "to": "kethira-sohl-armorgear-bvcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvcloak",
+        "to": "kethira-sohl-armorgear-bvcloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvcowl",
+        "to": "kethira-sohl-armorgear-bvcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvest",
+        "to": "kethira-sohl-armorgear-bvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvglv",
+        "to": "kethira-sohl-armorgear-bvglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvhat",
+        "to": "kethira-sohl-armorgear-bvhat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvmitt",
+        "to": "kethira-sohl-armorgear-bvmitt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvmntl",
+        "to": "kethira-sohl-armorgear-bvmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvrobe",
+        "to": "kethira-sohl-armorgear-bvrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvshirt",
+        "to": "kethira-sohl-armorgear-bvshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvstnc",
+        "to": "kethira-sohl-armorgear-bvstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvtrsr",
+        "to": "kethira-sohl-armorgear-bvtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvtunic",
+        "to": "kethira-sohl-armorgear-bvtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-bvvest",
+        "to": "kethira-sohl-armorgear-bvvest"
     },
     {
         "from": "sohl-sohl-armorgear-cbrch",
         "to": "kethira-sohl-armorgear-cbrch"
     },
     {
+        "from": "sohl-sohl-armorgear-ccap",
+        "to": "kethira-sohl-armorgear-ccap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ccboot",
+        "to": "kethira-sohl-armorgear-ccboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ccoat",
+        "to": "kethira-sohl-armorgear-ccoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ccowl",
+        "to": "kethira-sohl-armorgear-ccowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cglv",
+        "to": "kethira-sohl-armorgear-cglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cgntl",
+        "to": "kethira-sohl-armorgear-cgntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-chood",
+        "to": "kethira-sohl-armorgear-chood"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ckboot",
+        "to": "kethira-sohl-armorgear-ckboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cleg",
+        "to": "kethira-sohl-armorgear-cleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cloin",
+        "to": "kethira-sohl-armorgear-cloin"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cmntl",
+        "to": "kethira-sohl-armorgear-cmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-crobe",
+        "to": "kethira-sohl-armorgear-crobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cscoat",
+        "to": "kethira-sohl-armorgear-cscoat"
+    },
+    {
         "from": "sohl-sohl-armorgear-cshirt",
         "to": "kethira-sohl-armorgear-cshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cshoe",
+        "to": "kethira-sohl-armorgear-cshoe"
     },
     {
         "from": "sohl-sohl-armorgear-cstnc",
@@ -24,6 +204,274 @@
         "to": "kethira-sohl-armorgear-ctrsr"
     },
     {
+        "from": "sohl-sohl-armorgear-ctunic",
+        "to": "kethira-sohl-armorgear-ctunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvcloak",
+        "to": "kethira-sohl-armorgear-cvcloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvcowl",
+        "to": "kethira-sohl-armorgear-cvcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvest",
+        "to": "kethira-sohl-armorgear-cvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvleg",
+        "to": "kethira-sohl-armorgear-cvleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvrobe",
+        "to": "kethira-sohl-armorgear-cvrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvscoat",
+        "to": "kethira-sohl-armorgear-cvscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvtunic",
+        "to": "kethira-sohl-armorgear-cvtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-cvvest",
+        "to": "kethira-sohl-armorgear-cvvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ecap",
+        "to": "kethira-sohl-armorgear-ecap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ecloak",
+        "to": "kethira-sohl-armorgear-ecloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ecowl",
+        "to": "kethira-sohl-armorgear-ecowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-eglv",
+        "to": "kethira-sohl-armorgear-eglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ehat",
+        "to": "kethira-sohl-armorgear-ehat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-emntl",
+        "to": "kethira-sohl-armorgear-emntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-erobe",
+        "to": "kethira-sohl-armorgear-erobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-eshirt",
+        "to": "kethira-sohl-armorgear-eshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-etunic",
+        "to": "kethira-sohl-armorgear-etunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-evest",
+        "to": "kethira-sohl-armorgear-evest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-gcoat",
+        "to": "kethira-sohl-armorgear-gcoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-glngvest",
+        "to": "kethira-sohl-armorgear-glngvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-gsht",
+        "to": "kethira-sohl-armorgear-gsht"
+    },
+    {
+        "from": "sohl-sohl-armorgear-gstnc",
+        "to": "kethira-sohl-armorgear-gstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-gtnc",
+        "to": "kethira-sohl-armorgear-gtnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-gvest",
+        "to": "kethira-sohl-armorgear-gvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsbrch",
+        "to": "kethira-sohl-armorgear-hsbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hscap",
+        "to": "kethira-sohl-armorgear-hscap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsclk",
+        "to": "kethira-sohl-armorgear-hsclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hscoat",
+        "to": "kethira-sohl-armorgear-hscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hscowl",
+        "to": "kethira-sohl-armorgear-hscowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsdress",
+        "to": "kethira-sohl-armorgear-hsdress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsleg",
+        "to": "kethira-sohl-armorgear-hsleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsmntl",
+        "to": "kethira-sohl-armorgear-hsmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsrobe",
+        "to": "kethira-sohl-armorgear-hsrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsscoat",
+        "to": "kethira-sohl-armorgear-hsscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsskirt",
+        "to": "kethira-sohl-armorgear-hsskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsstnc",
+        "to": "kethira-sohl-armorgear-hsstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsswd",
+        "to": "kethira-sohl-armorgear-hsswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hstrsr",
+        "to": "kethira-sohl-armorgear-hstrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hstunic",
+        "to": "kethira-sohl-armorgear-hstunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-hsvest",
+        "to": "kethira-sohl-armorgear-hsvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-k34hlm",
+        "to": "kethira-sohl-armorgear-k34hlm"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kail",
+        "to": "kethira-sohl-armorgear-kail"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kbrst",
+        "to": "kethira-sohl-armorgear-kbrst"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kcou",
+        "to": "kethira-sohl-armorgear-kcou"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kcui",
+        "to": "kethira-sohl-armorgear-kcui"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kgrvs",
+        "to": "kethira-sohl-armorgear-kgrvs"
+    },
+    {
+        "from": "sohl-sohl-armorgear-khlfhelm",
+        "to": "kethira-sohl-armorgear-khlfhelm"
+    },
+    {
+        "from": "sohl-sohl-armorgear-khlm",
+        "to": "kethira-sohl-armorgear-khlm"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kknee",
+        "to": "kethira-sohl-armorgear-kknee"
+    },
+    {
+        "from": "sohl-sohl-armorgear-krebr",
+        "to": "kethira-sohl-armorgear-krebr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kspld",
+        "to": "kethira-sohl-armorgear-kspld"
+    },
+    {
+        "from": "sohl-sohl-armorgear-kvamb",
+        "to": "kethira-sohl-armorgear-kvamb"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lapn",
+        "to": "kethira-sohl-armorgear-lapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lcap",
+        "to": "kethira-sohl-armorgear-lcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lclk",
+        "to": "kethira-sohl-armorgear-lclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lcoat",
+        "to": "kethira-sohl-armorgear-lcoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lcowl",
+        "to": "kethira-sohl-armorgear-lcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ldress",
+        "to": "kethira-sohl-armorgear-ldress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lhat",
+        "to": "kethira-sohl-armorgear-lhat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lleg",
+        "to": "kethira-sohl-armorgear-lleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lmntl",
+        "to": "kethira-sohl-armorgear-lmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lnbrch",
+        "to": "kethira-sohl-armorgear-lnbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lnswd",
+        "to": "kethira-sohl-armorgear-lnswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lrobe",
+        "to": "kethira-sohl-armorgear-lrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lscoat",
+        "to": "kethira-sohl-armorgear-lscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lshirt",
+        "to": "kethira-sohl-armorgear-lshirt"
+    },
+    {
         "from": "sohl-sohl-armorgear-lskirt",
         "to": "kethira-sohl-armorgear-lskirt"
     },
@@ -32,12 +480,164 @@
         "to": "kethira-sohl-armorgear-lstnc"
     },
     {
+        "from": "sohl-sohl-armorgear-ltapn",
+        "to": "kethira-sohl-armorgear-ltapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltbrch",
+        "to": "kethira-sohl-armorgear-ltbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltbrcr",
+        "to": "kethira-sohl-armorgear-ltbrcr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltcap",
+        "to": "kethira-sohl-armorgear-ltcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltcboot",
+        "to": "kethira-sohl-armorgear-ltcboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltcloak",
+        "to": "kethira-sohl-armorgear-ltcloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltcowl",
+        "to": "kethira-sohl-armorgear-ltcowl"
+    },
+    {
         "from": "sohl-sohl-armorgear-ltglove",
         "to": "kethira-sohl-armorgear-ltglove"
     },
     {
+        "from": "sohl-sohl-armorgear-lthat",
+        "to": "kethira-sohl-armorgear-lthat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltkboot",
+        "to": "kethira-sohl-armorgear-ltkboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltlgshrt",
+        "to": "kethira-sohl-armorgear-ltlgshrt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltlngvst",
+        "to": "kethira-sohl-armorgear-ltlngvst"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltloin",
+        "to": "kethira-sohl-armorgear-ltloin"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltmntl",
+        "to": "kethira-sohl-armorgear-ltmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltrobe",
+        "to": "kethira-sohl-armorgear-ltrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltrsr",
+        "to": "kethira-sohl-armorgear-ltrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltscoat",
+        "to": "kethira-sohl-armorgear-ltscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltshirt",
+        "to": "kethira-sohl-armorgear-ltshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltshoe",
+        "to": "kethira-sohl-armorgear-ltshoe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltskirt",
+        "to": "kethira-sohl-armorgear-ltskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltsndls",
+        "to": "kethira-sohl-armorgear-ltsndls"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltstunic",
+        "to": "kethira-sohl-armorgear-ltstunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lttrsr",
+        "to": "kethira-sohl-armorgear-lttrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lttunic",
+        "to": "kethira-sohl-armorgear-lttunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltunic",
+        "to": "kethira-sohl-armorgear-ltunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ltvest",
+        "to": "kethira-sohl-armorgear-ltvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-lvest",
+        "to": "kethira-sohl-armorgear-lvest"
+    },
+    {
         "from": "sohl-sohl-armorgear-mbyr",
         "to": "kethira-sohl-armorgear-mbyr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mcui",
+        "to": "kethira-sohl-armorgear-mcui"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mcwl",
+        "to": "kethira-sohl-armorgear-mcwl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mhbgn",
+        "to": "kethira-sohl-armorgear-mhbgn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mhbk",
+        "to": "kethira-sohl-armorgear-mhbk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mlcowl",
+        "to": "kethira-sohl-armorgear-mlcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mleg",
+        "to": "kethira-sohl-armorgear-mleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mlhbk",
+        "to": "kethira-sohl-armorgear-mlhbk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mlshirt",
+        "to": "kethira-sohl-armorgear-mlshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mmtn",
+        "to": "kethira-sohl-armorgear-mmtn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-msbyr",
+        "to": "kethira-sohl-armorgear-msbyr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mshirt",
+        "to": "kethira-sohl-armorgear-mshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-mvest",
+        "to": "kethira-sohl-armorgear-mvest"
     },
     {
         "from": "sohl-sohl-armorgear-pcap",
@@ -48,24 +648,216 @@
         "to": "kethira-sohl-armorgear-pcoat"
     },
     {
+        "from": "sohl-sohl-armorgear-pcuis",
+        "to": "kethira-sohl-armorgear-pcuis"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pcwl",
+        "to": "kethira-sohl-armorgear-pcwl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pdclk",
+        "to": "kethira-sohl-armorgear-pdclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-phlm",
+        "to": "kethira-sohl-armorgear-phlm"
+    },
+    {
         "from": "sohl-sohl-armorgear-pl34hlm",
         "to": "kethira-sohl-armorgear-pl34hlm"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plail",
+        "to": "kethira-sohl-armorgear-plail"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plbreast",
+        "to": "kethira-sohl-armorgear-plbreast"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plcou",
+        "to": "kethira-sohl-armorgear-plcou"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plcui",
+        "to": "kethira-sohl-armorgear-plcui"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pleg",
+        "to": "kethira-sohl-armorgear-pleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plgrvs",
+        "to": "kethira-sohl-armorgear-plgrvs"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plgsht",
+        "to": "kethira-sohl-armorgear-plgsht"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plgthlm",
+        "to": "kethira-sohl-armorgear-plgthlm"
     },
     {
         "from": "sohl-sohl-armorgear-plhhelm",
         "to": "kethira-sohl-armorgear-plhhelm"
     },
     {
+        "from": "sohl-sohl-armorgear-plkncp",
+        "to": "kethira-sohl-armorgear-plkncp"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plrebr",
+        "to": "kethira-sohl-armorgear-plrebr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plspld",
+        "to": "kethira-sohl-armorgear-plspld"
+    },
+    {
+        "from": "sohl-sohl-armorgear-plvamb",
+        "to": "kethira-sohl-armorgear-plvamb"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pmitn",
+        "to": "kethira-sohl-armorgear-pmitn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pmntl",
+        "to": "kethira-sohl-armorgear-pmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ppant",
+        "to": "kethira-sohl-armorgear-ppant"
+    },
+    {
+        "from": "sohl-sohl-armorgear-pscoat",
+        "to": "kethira-sohl-armorgear-pscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-psht",
+        "to": "kethira-sohl-armorgear-psht"
+    },
+    {
         "from": "sohl-sohl-armorgear-pstnc",
         "to": "kethira-sohl-armorgear-pstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ptnc",
+        "to": "kethira-sohl-armorgear-ptnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-ptrsr",
+        "to": "kethira-sohl-armorgear-ptrsr"
     },
     {
         "from": "sohl-sohl-armorgear-pvest",
         "to": "kethira-sohl-armorgear-pvest"
     },
     {
+        "from": "sohl-sohl-armorgear-qcap",
+        "to": "kethira-sohl-armorgear-qcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qcoat",
+        "to": "kethira-sohl-armorgear-qcoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qcui",
+        "to": "kethira-sohl-armorgear-qcui"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qcwl",
+        "to": "kethira-sohl-armorgear-qcwl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qlgsht",
+        "to": "kethira-sohl-armorgear-qlgsht"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qmntl",
+        "to": "kethira-sohl-armorgear-qmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qscoat",
+        "to": "kethira-sohl-armorgear-qscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qsht",
+        "to": "kethira-sohl-armorgear-qsht"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qstnc",
+        "to": "kethira-sohl-armorgear-qstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qtnc",
+        "to": "kethira-sohl-armorgear-qtnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qtrsr",
+        "to": "kethira-sohl-armorgear-qtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-qvest",
+        "to": "kethira-sohl-armorgear-qvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rbrch",
+        "to": "kethira-sohl-armorgear-rbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rbyr",
+        "to": "kethira-sohl-armorgear-rbyr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rcap",
+        "to": "kethira-sohl-armorgear-rcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rclk",
+        "to": "kethira-sohl-armorgear-rclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rcowl",
+        "to": "kethira-sohl-armorgear-rcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rglv",
+        "to": "kethira-sohl-armorgear-rglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhapr",
+        "to": "kethira-sohl-armorgear-rhapr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhat",
+        "to": "kethira-sohl-armorgear-rhat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhbk",
+        "to": "kethira-sohl-armorgear-rhbk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhbrch",
+        "to": "kethira-sohl-armorgear-rhbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhbrcr",
+        "to": "kethira-sohl-armorgear-rhbrcr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhcap",
+        "to": "kethira-sohl-armorgear-rhcap"
+    },
+    {
         "from": "sohl-sohl-armorgear-rhcboot",
         "to": "kethira-sohl-armorgear-rhcboot"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhcowl",
+        "to": "kethira-sohl-armorgear-rhcowl"
     },
     {
         "from": "sohl-sohl-armorgear-rhgntl",
@@ -76,36 +868,460 @@
         "to": "kethira-sohl-armorgear-rhkboot"
     },
     {
+        "from": "sohl-sohl-armorgear-rhlngvst",
+        "to": "kethira-sohl-armorgear-rhlngvst"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhloin",
+        "to": "kethira-sohl-armorgear-rhloin"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhmntl",
+        "to": "kethira-sohl-armorgear-rhmntl"
+    },
+    {
         "from": "sohl-sohl-armorgear-rhshoe",
         "to": "kethira-sohl-armorgear-rhshoe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhskirt",
+        "to": "kethira-sohl-armorgear-rhskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhstunic",
+        "to": "kethira-sohl-armorgear-rhstunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rhtrsr",
+        "to": "kethira-sohl-armorgear-rhtrsr"
     },
     {
         "from": "sohl-sohl-armorgear-rhtunic",
         "to": "kethira-sohl-armorgear-rhtunic"
     },
     {
+        "from": "sohl-sohl-armorgear-rhvest",
+        "to": "kethira-sohl-armorgear-rhvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rleg",
+        "to": "kethira-sohl-armorgear-rleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rmntl",
+        "to": "kethira-sohl-armorgear-rmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rmtn",
+        "to": "kethira-sohl-armorgear-rmtn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rnleg",
+        "to": "kethira-sohl-armorgear-rnleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rnvest",
+        "to": "kethira-sohl-armorgear-rnvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rrobe",
+        "to": "kethira-sohl-armorgear-rrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rshirt",
+        "to": "kethira-sohl-armorgear-rshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rskirt",
+        "to": "kethira-sohl-armorgear-rskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rstnc",
+        "to": "kethira-sohl-armorgear-rstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rswd",
+        "to": "kethira-sohl-armorgear-rswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rtrsr",
+        "to": "kethira-sohl-armorgear-rtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rtunic",
+        "to": "kethira-sohl-armorgear-rtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-rvest",
+        "to": "kethira-sohl-armorgear-rvest"
+    },
+    {
         "from": "sohl-sohl-armorgear-sbyrn",
         "to": "kethira-sohl-armorgear-sbyrn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-scui",
+        "to": "kethira-sohl-armorgear-scui"
+    },
+    {
+        "from": "sohl-sohl-armorgear-scwl",
+        "to": "kethira-sohl-armorgear-scwl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgapn",
+        "to": "kethira-sohl-armorgear-sgapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgbrch",
+        "to": "kethira-sohl-armorgear-sgbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgcap",
+        "to": "kethira-sohl-armorgear-sgcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgclk",
+        "to": "kethira-sohl-armorgear-sgclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgcowl",
+        "to": "kethira-sohl-armorgear-sgcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgdress",
+        "to": "kethira-sohl-armorgear-sgdress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgleg",
+        "to": "kethira-sohl-armorgear-sgleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgmntl",
+        "to": "kethira-sohl-armorgear-sgmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgntl",
+        "to": "kethira-sohl-armorgear-sgntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgrobe",
+        "to": "kethira-sohl-armorgear-sgrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgshirt",
+        "to": "kethira-sohl-armorgear-sgshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgskirt",
+        "to": "kethira-sohl-armorgear-sgskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgstnc",
+        "to": "kethira-sohl-armorgear-sgstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgswd",
+        "to": "kethira-sohl-armorgear-sgswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgtrsr",
+        "to": "kethira-sohl-armorgear-sgtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgtunic",
+        "to": "kethira-sohl-armorgear-sgtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sgvest",
+        "to": "kethira-sohl-armorgear-sgvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-shabg",
+        "to": "kethira-sohl-armorgear-shabg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-shaub",
+        "to": "kethira-sohl-armorgear-shaub"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sleg",
+        "to": "kethira-sohl-armorgear-sleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkapn",
+        "to": "kethira-sohl-armorgear-slkapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkclk",
+        "to": "kethira-sohl-armorgear-slkclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkcoat",
+        "to": "kethira-sohl-armorgear-slkcoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkdress",
+        "to": "kethira-sohl-armorgear-slkdress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkglv",
+        "to": "kethira-sohl-armorgear-slkglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkleg",
+        "to": "kethira-sohl-armorgear-slkleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkmntl",
+        "to": "kethira-sohl-armorgear-slkmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkrobe",
+        "to": "kethira-sohl-armorgear-slkrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkscoat",
+        "to": "kethira-sohl-armorgear-slkscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkshirt",
+        "to": "kethira-sohl-armorgear-slkshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkstnc",
+        "to": "kethira-sohl-armorgear-slkstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkswd",
+        "to": "kethira-sohl-armorgear-slkswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slktunic",
+        "to": "kethira-sohl-armorgear-slktunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slkvest",
+        "to": "kethira-sohl-armorgear-slkvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slscap",
+        "to": "kethira-sohl-armorgear-slscap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slscloak",
+        "to": "kethira-sohl-armorgear-slscloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slscowl",
+        "to": "kethira-sohl-armorgear-slscowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slslgsh",
+        "to": "kethira-sohl-armorgear-slslgsh"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slsrobe",
+        "to": "kethira-sohl-armorgear-slsrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slsshirt",
+        "to": "kethira-sohl-armorgear-slsshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slsstnc",
+        "to": "kethira-sohl-armorgear-slsstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slstunic",
+        "to": "kethira-sohl-armorgear-slstunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-slsvest",
+        "to": "kethira-sohl-armorgear-slsvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sslbyrn",
+        "to": "kethira-sohl-armorgear-sslbyrn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-sthat",
+        "to": "kethira-sohl-armorgear-sthat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-stshoes",
+        "to": "kethira-sohl-armorgear-stshoes"
+    },
+    {
+        "from": "sohl-sohl-armorgear-stskirt",
+        "to": "kethira-sohl-armorgear-stskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-svest",
+        "to": "kethira-sohl-armorgear-svest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vapn",
+        "to": "kethira-sohl-armorgear-vapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vbrch",
+        "to": "kethira-sohl-armorgear-vbrch"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vcap",
+        "to": "kethira-sohl-armorgear-vcap"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vclk",
+        "to": "kethira-sohl-armorgear-vclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vcowl",
+        "to": "kethira-sohl-armorgear-vcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vdress",
+        "to": "kethira-sohl-armorgear-vdress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vglv",
+        "to": "kethira-sohl-armorgear-vglv"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vhat",
+        "to": "kethira-sohl-armorgear-vhat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vleg",
+        "to": "kethira-sohl-armorgear-vleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vmntl",
+        "to": "kethira-sohl-armorgear-vmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vrobe",
+        "to": "kethira-sohl-armorgear-vrobe"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vshirt",
+        "to": "kethira-sohl-armorgear-vshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vstnc",
+        "to": "kethira-sohl-armorgear-vstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vtrsr",
+        "to": "kethira-sohl-armorgear-vtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vtunic",
+        "to": "kethira-sohl-armorgear-vtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-vvest",
+        "to": "kethira-sohl-armorgear-vvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wapn",
+        "to": "kethira-sohl-armorgear-wapn"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wbrch",
+        "to": "kethira-sohl-armorgear-wbrch"
     },
     {
         "from": "sohl-sohl-armorgear-wcap",
         "to": "kethira-sohl-armorgear-wcap"
     },
     {
+        "from": "sohl-sohl-armorgear-wcboot",
+        "to": "kethira-sohl-armorgear-wcboot"
+    },
+    {
         "from": "sohl-sohl-armorgear-wclk",
         "to": "kethira-sohl-armorgear-wclk"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wcoat",
+        "to": "kethira-sohl-armorgear-wcoat"
     },
     {
         "from": "sohl-sohl-armorgear-wcowl",
         "to": "kethira-sohl-armorgear-wcowl"
     },
     {
+        "from": "sohl-sohl-armorgear-wdress",
+        "to": "kethira-sohl-armorgear-wdress"
+    },
+    {
+        "from": "sohl-sohl-armorgear-what",
+        "to": "kethira-sohl-armorgear-what"
+    },
+    {
+        "from": "sohl-sohl-armorgear-whclk",
+        "to": "kethira-sohl-armorgear-whclk"
+    },
+    {
         "from": "sohl-sohl-armorgear-wleg",
         "to": "kethira-sohl-armorgear-wleg"
     },
     {
+        "from": "sohl-sohl-armorgear-wmntl",
+        "to": "kethira-sohl-armorgear-wmntl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wrobe",
+        "to": "kethira-sohl-armorgear-wrobe"
+    },
+    {
         "from": "sohl-sohl-armorgear-wscoat",
         "to": "kethira-sohl-armorgear-wscoat"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wshirt",
+        "to": "kethira-sohl-armorgear-wshirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wskirt",
+        "to": "kethira-sohl-armorgear-wskirt"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wstnc",
+        "to": "kethira-sohl-armorgear-wstnc"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wswd",
+        "to": "kethira-sohl-armorgear-wswd"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wtrsr",
+        "to": "kethira-sohl-armorgear-wtrsr"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wtunic",
+        "to": "kethira-sohl-armorgear-wtunic"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wvest",
+        "to": "kethira-sohl-armorgear-wvest"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wxcvcloak",
+        "to": "kethira-sohl-armorgear-wxcvcloak"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wxcvcowl",
+        "to": "kethira-sohl-armorgear-wxcvcowl"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wxcvleg",
+        "to": "kethira-sohl-armorgear-wxcvleg"
+    },
+    {
+        "from": "sohl-sohl-armorgear-wxcvtunic",
+        "to": "kethira-sohl-armorgear-wxcvtunic"
     },
     {
         "from": "sohl-sohl-containergear-backpk",

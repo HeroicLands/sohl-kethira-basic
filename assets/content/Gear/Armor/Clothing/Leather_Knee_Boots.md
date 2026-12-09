@@ -1,0 +1,31 @@
+---
+shortcode: ltkboot
+name: {full: Leather Knee Boots}
+type: armorgear
+description: "Durable leather foot coverings extending above the knee for flexible footwear."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-leatherboot
+  templatePriority: 0
+  packFolder: clothing
+  pack: gear
+sohl:
+  craft: {skill: hide, secondary: []}
+  kbcat: leather
+  armorType: Knee Boots
+  detailMaterial: Leather
+  system:
+    weightBase: 2.2
+    valueBase: 180
+    durabilityBase: 9
+    material: Leather
+    locations: {flexible: [lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
+    protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Durable leather foot coverings extending above the knee for flexible footwear.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

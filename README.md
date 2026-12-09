@@ -28,7 +28,7 @@ This module is available at no cost, and is a work of Fanon as described in the 
 No part of this module may be used commercially without express permission of Kelestia Productions.
 
 The items in the **Gear** compendium and the Alchemy and Fate mystical abilities in the
-**Mysteries** compendium are adapted from Song of Heroic Lands v0.8.8 content by Tom
+**Mysteries** compendium are adapted from Song of Heroic Lands content by Tom
 Rodriguez, and are licensed under CC BY-NC-SA 4.0 like the rest of this module.
 
 **Adapted to Foundry VTT:** Tom Rodriguez

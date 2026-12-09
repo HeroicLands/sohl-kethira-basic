@@ -4,8 +4,8 @@
  */
 
 /**
- * Every Kethira note whose type and shortcode match a note of SoHL's v0.8.8
- * gear catalog differs from that source note only by the import's changes:
+ * Every Kethira note whose type and shortcode match a note of SoHL's gear
+ * catalog at commit 6cedb715bc differs from that source note only by the import's changes:
  *
  * - `name` drops an empty `aliases` list and is otherwise the same;
  * - an item's `data` is the source `data` with `kind` first, `icon` prefixed
@@ -15,11 +15,10 @@
  * - every other frontmatter line, the whole `sohl:` block included, is the
  *   source line byte for byte, and an introduction's body is the source body.
  *
- * The armor listed in `LATER_ARMOR_GRADES` takes its `protectionBase` from a
- * later SoHL commit, and the mystical abilities the address map pairs with SoHL
- * keep their source mechanics; both are described where they are declared.
+ * The mystical abilities the address map pairs with SoHL keep their source
+ * mechanics; that is described where they are declared.
  *
- * The source comes from a git repository holding SoHL's v0.8.8 commit; see
+ * The source comes from a git repository holding SoHL commit 6cedb715bc; see
  * `utils/sohl-source.mjs` for where it is looked for and how to fetch it.
  */
 import assert from "node:assert/strict";
@@ -45,51 +44,10 @@ const KINDS = {
  * The gear types imported in full: every source note of the type, and the
  * introduction whose shortcode is the type, has its Kethira note.
  */
-const COMPLETE_TYPES = ["projectilegear"];
+const COMPLETE_TYPES = ["projectilegear", "armorgear"];
 
 /**
- * Armor whose `protectionBase` carries the armor grades of SoHL commit
- * `6cedb715bcff468d2f55cae6b6053bcf386fb3b7`, a commit after v0.8.8, rather than
- * the v0.8.8 values. Each value here is the one that commit holds for the
- * shortcode. The note's `protectionBase` line must equal it exactly, and the
- * note differs from its v0.8.8 source in that line and in nothing else beyond
- * the import's changes.
- *
- * The owner has not yet decided whether the remaining gear folders import from v0.8.8 or from the later commit 6cedb715bc; that question is open on the issue for this work.
- */
-const LATER_ARMOR_GRADES = new Map(
-    [
-        ["bclk", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["cbrch", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["cshirt", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["cstnc", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["cswd", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["ctrsr", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["lskirt", "{blunt: 0, edged: 0, piercing: 0, fire: 0}"],
-        ["lstnc", "{blunt: 0, edged: 0, piercing: 0, fire: 0}"],
-        ["ltglove", "{blunt: 1, edged: 1, piercing: 1, fire: 1}"],
-        ["mbyr", "{blunt: 2, edged: 8, piercing: 7, fire: 3}"],
-        ["pcap", "{blunt: 2, edged: 2, piercing: 1, fire: 2}"],
-        ["pcoat", "{blunt: 2, edged: 2, piercing: 1, fire: 2}"],
-        ["pl34hlm", "{blunt: 6, edged: 11, piercing: 9, fire: 5}"],
-        ["plhhelm", "{blunt: 6, edged: 11, piercing: 9, fire: 5}"],
-        ["pstnc", "{blunt: 2, edged: 2, piercing: 1, fire: 2}"],
-        ["pvest", "{blunt: 2, edged: 2, piercing: 1, fire: 2}"],
-        ["rhcboot", "{blunt: 1, edged: 2, piercing: 1, fire: 3}"],
-        ["rhgntl", "{blunt: 1, edged: 2, piercing: 1, fire: 3}"],
-        ["rhkboot", "{blunt: 1, edged: 2, piercing: 1, fire: 3}"],
-        ["rhshoe", "{blunt: 1, edged: 2, piercing: 1, fire: 3}"],
-        ["rhtunic", "{blunt: 1, edged: 2, piercing: 1, fire: 3}"],
-        ["wcap", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["wclk", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["wcowl", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["wleg", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-        ["wscoat", "{blunt: 0, edged: 1, piercing: 0, fire: 1}"],
-    ].map(([shortcode, grade]) => [`armorgear-${shortcode}`, `    protectionBase: ${grade}`]),
-);
-
-/**
- * The non-gear items adapted from v0.8.8: the mystical abilities the address
+ * The non-gear items adapted from SoHL: the mystical abilities the address
  * map pairs with SoHL. Each keeps its source `shortcode`, `type`, `subType`,
  * `tags` and `sohl:` block byte for byte, its `name` without an empty `aliases`
  * list, and its source `data` with `icon` prefixed by `sohl-none-icon-`, `kind`
@@ -154,13 +112,7 @@ test("every imported note differs from its source only by the import's changes",
         assert.deepEqual(Object.keys(fm), Object.keys(src.fm), `${where}: top-level keys`);
 
         const ours = otherLines(local.frontmatter);
-        let theirs = otherLines(from.frontmatter);
-        const grade = LATER_ARMOR_GRADES.get(key(fm));
-        if (grade) {
-            const at = theirs.findIndex((line) => line.startsWith("    protectionBase:"));
-            assert.ok(at >= 0, `${where}: no protectionBase line at the source`);
-            theirs = theirs.with(at, grade);
-        }
+        const theirs = otherLines(from.frontmatter);
         assert.deepEqual(ours, theirs, `${where}: frontmatter outside name and data`);
 
         const { aliases, ...rest } = src.fm.name;
@@ -180,12 +132,6 @@ test("every imported note differs from its source only by the import's changes",
         assert.deepEqual(Object.keys(fm.data), Object.keys(data), `${where}: data key order`);
         assert.equal(local.body, `\n${src.fm.description}\n\n${BOOK_LINE}\n`, `${where}: body`);
     }
-});
-
-test("every armor-grade exception names an imported note", () => {
-    const keys = new Set(imported.map(({ fm }) => key(fm)));
-    for (const exception of LATER_ARMOR_GRADES.keys())
-        assert.ok(keys.has(exception), `${exception}: no Kethira note`);
 });
 
 test("every imported item has its address pair", () => {
