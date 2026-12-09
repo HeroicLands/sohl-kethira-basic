@@ -24,7 +24,7 @@
 # both worth seeing in one run, rather than whichever comes first hiding the
 # other.
 #
-# Every run is cold: `build/` is gitignored and holds the dependency catalogue
+# Every run is cold: `build/` is gitignored and holds the dependency catalog
 # too, so a runner starts with nothing.
 name: Lint
 
@@ -70,8 +70,9 @@ jobs:
             # toolchain. Two checks do not: `lint:addresses` and
             # `lint:content-links` resolve addresses into `sohl`, whose content
             # index is fetched rather than vendored, so this job reaches the
-            # network exactly once — in the step after this one. It still
-            # compiles no pack.
+            # network in the step after this one. The imported-gear check reads
+            # SoHL's source commit, fetched in its own step. It still compiles
+            # no pack.
             - name: Install dependencies
               run: npm ci
 
@@ -121,6 +122,20 @@ jobs:
             - name: Check Kethira item addresses
               if: ${{ !cancelled() }}
               run: node --test utils/item-addresses.test.mjs
+
+            # The gear imported from SoHL v0.8.8 is compared with that commit,
+            # fetched alone from the public mirror into `build/sohl-source`.
+            - name: Fetch the SoHL gear source
+              if: ${{ !cancelled() }}
+              run: |
+                  git init -q build/sohl-source
+                  git -C build/sohl-source fetch -q --depth 1 https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT.git c90a4df94a9c0753e30ca538a1417cab6c62406c
+
+            # Each imported gear note differs from its SoHL source only by the
+            # import's changes.
+            - name: Check imported SoHL gear
+              if: ${{ !cancelled() }}
+              run: node --test utils/sohl-gear.test.mjs
 
     build:
         name: Content pack compile

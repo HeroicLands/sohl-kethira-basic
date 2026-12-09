@@ -12,9 +12,9 @@ HârnWorld setting. However, none of the documentation of any of those items are
 to effectively play using this module, you will need to purchase the
 [HarnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF, available from Kelestia.com.
 
-The **Gear** compendium holds the armor, clothing, weapons, projectiles, containers and coin
-the pregenerated characters carry, and the **Mysteries** compendium holds the mystical
-abilities, Alchemy and Fate among them. Drag an item from either compendium onto a character
+The **Gear** compendium holds armor, clothing, weapons, projectiles, containers and coin,
+the gear the pregenerated characters carry among it, and the **Mysteries**
+compendium holds the mystical abilities, Alchemy and Fate among them. Drag an item from either compendium onto a character
 sheet to give it to that character.
 
 # Credits
@@ -26,5 +26,9 @@ of HârnMaster by N. Robin Crossby.
 
 This module is available at no cost, and is a work of Fanon as described in the LICENSE file.
 No part of this module may be used commercially without express permission of Kelestia Productions.
+
+The items in the **Gear** compendium and the Alchemy and Fate mystical abilities in the
+**Mysteries** compendium are adapted from Song of Heroic Lands v0.8.8 content by Tom
+Rodriguez, and are licensed under CC BY-NC-SA 4.0 like the rest of this module.
 
 **Adapted to Foundry VTT:** Tom Rodriguez

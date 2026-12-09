@@ -140,12 +140,80 @@
         "to": "kethira-sohl-mysticalability-fate"
     },
     {
+        "from": "sohl-sohl-projectilegear-arwhblt",
+        "to": "kethira-sohl-projectilegear-arwhblt"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-arwhbod",
+        "to": "kethira-sohl-projectilegear-arwhbod"
+    },
+    {
         "from": "sohl-sohl-projectilegear-arwhbrd",
         "to": "kethira-sohl-projectilegear-arwhbrd"
     },
     {
+        "from": "sohl-sohl-projectilegear-arwlblt",
+        "to": "kethira-sohl-projectilegear-arwlblt"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-arwlbod",
+        "to": "kethira-sohl-projectilegear-arwlbod"
+    },
+    {
         "from": "sohl-sohl-projectilegear-arwlbrd",
         "to": "kethira-sohl-projectilegear-arwlbrd"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-arwstd",
+        "to": "kethira-sohl-projectilegear-arwstd"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bdrt",
+        "to": "kethira-sohl-projectilegear-bdrt"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-blthblt",
+        "to": "kethira-sohl-projectilegear-blthblt"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-blthbod",
+        "to": "kethira-sohl-projectilegear-blthbod"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-blthbrd",
+        "to": "kethira-sohl-projectilegear-blthbrd"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bltlblt",
+        "to": "kethira-sohl-projectilegear-bltlblt"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bltlbod",
+        "to": "kethira-sohl-projectilegear-bltlbod"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bltlbrd",
+        "to": "kethira-sohl-projectilegear-bltlbrd"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bltsge",
+        "to": "kethira-sohl-projectilegear-bltsge"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-bltstd",
+        "to": "kethira-sohl-projectilegear-bltstd"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-lbul",
+        "to": "kethira-sohl-projectilegear-lbul"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-sston",
+        "to": "kethira-sohl-projectilegear-sston"
+    },
+    {
+        "from": "sohl-sohl-projectilegear-stnsge",
+        "to": "kethira-sohl-projectilegear-stnsge"
     },
     {
         "from": "sohl-sohl-weapongear-baxe",
