@@ -5,4 +5,4 @@ type: folder
 data: {parent: possessions, color: "#6B8E23"}
 ---
 
-Groups the Jewelry and Cash folder, in Possessions.
+Groups the Cooking, Expedition, Food, Furniture, Instruments, Jewelry and Cash, Lighting, Music, Natural, Religious, Scribe, Spirits, Stone, Tack and Textile folders, in Possessions.

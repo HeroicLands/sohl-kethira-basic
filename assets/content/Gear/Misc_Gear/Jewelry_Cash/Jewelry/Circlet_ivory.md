@@ -1,0 +1,21 @@
+---
+shortcode: circletivory
+name: {full: "Circlet, ivory"}
+type: miscgear
+description: "A plain band for the brow, worn by those with rank enough to show it and not enough for a coronet, in carved ivory."
+tags: [jewelry_cash]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  templatePriority: 0
+  packFolder: jewelry
+  pack: gear
+sohl:
+  craft: {skill: jewl, secondary: []}
+  kbcat: jewelry
+  system: {weightBase: 0.15, valueBase: 56, qualityBase: 0, durabilityBase: 3}
+---
+
+A plain band for the brow, worn by those with rank enough to show it and not enough for a coronet, in carved ivory.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

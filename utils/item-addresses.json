@@ -1780,12 +1780,1864 @@
         "to": "kethira-sohl-containergear-wtrskin"
     },
     {
+        "from": "sohl-sohl-miscgear-agatecut",
+        "to": "kethira-sohl-miscgear-agatecut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-alehgsh",
+        "to": "kethira-sohl-miscgear-alehgsh"
+    },
+    {
+        "from": "sohl-sohl-miscgear-alekeg",
+        "to": "kethira-sohl-miscgear-alekeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-alept",
+        "to": "kethira-sohl-miscgear-alept"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amber",
+        "to": "kethira-sohl-miscgear-amber"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ambercut",
+        "to": "kethira-sohl-miscgear-ambercut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletbone",
+        "to": "kethira-sohl-miscgear-amuletbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletbronze",
+        "to": "kethira-sohl-miscgear-amuletbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletcopper",
+        "to": "kethira-sohl-miscgear-amuletcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletgold",
+        "to": "kethira-sohl-miscgear-amuletgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amulethorn",
+        "to": "kethira-sohl-miscgear-amulethorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletivory",
+        "to": "kethira-sohl-miscgear-amuletivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletsilver",
+        "to": "kethira-sohl-miscgear-amuletsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-amuletwood",
+        "to": "kethira-sohl-miscgear-amuletwood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-anchovies",
+        "to": "kethira-sohl-miscgear-anchovies"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletbone",
+        "to": "kethira-sohl-miscgear-ankletbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletbronze",
+        "to": "kethira-sohl-miscgear-ankletbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletcopper",
+        "to": "kethira-sohl-miscgear-ankletcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletgold",
+        "to": "kethira-sohl-miscgear-ankletgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-anklethorn",
+        "to": "kethira-sohl-miscgear-anklethorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletivory",
+        "to": "kethira-sohl-miscgear-ankletivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ankletsilver",
+        "to": "kethira-sohl-miscgear-ankletsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-apples",
+        "to": "kethira-sohl-miscgear-apples"
+    },
+    {
+        "from": "sohl-sohl-miscgear-applescrat",
+        "to": "kethira-sohl-miscgear-applescrat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-armrkit",
+        "to": "kethira-sohl-miscgear-armrkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-armrsup",
+        "to": "kethira-sohl-miscgear-armrsup"
+    },
+    {
+        "from": "sohl-sohl-miscgear-axlewagon",
+        "to": "kethira-sohl-miscgear-axlewagon"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bacon",
+        "to": "kethira-sohl-miscgear-bacon"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bagpipes",
+        "to": "kethira-sohl-miscgear-bagpipes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-baldricsho",
+        "to": "kethira-sohl-miscgear-baldricsho"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ballleathe",
+        "to": "kethira-sohl-miscgear-ballleathe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-barley",
+        "to": "kethira-sohl-miscgear-barley"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beadscer12",
+        "to": "kethira-sohl-miscgear-beadscer12"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beadscoppe",
+        "to": "kethira-sohl-miscgear-beadscoppe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beadsglass",
+        "to": "kethira-sohl-miscgear-beadsglass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beanscrate",
+        "to": "kethira-sohl-miscgear-beanscrate"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bedsingle",
+        "to": "kethira-sohl-miscgear-bedsingle"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beef",
+        "to": "kethira-sohl-miscgear-beef"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beerhgsh",
+        "to": "kethira-sohl-miscgear-beerhgsh"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beerkeg",
+        "to": "kethira-sohl-miscgear-beerkeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beerpt",
+        "to": "kethira-sohl-miscgear-beerpt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bellhand",
+        "to": "kethira-sohl-miscgear-bellhand"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bellsmall",
+        "to": "kethira-sohl-miscgear-bellsmall"
+    },
+    {
+        "from": "sohl-sohl-miscgear-belltemple",
+        "to": "kethira-sohl-miscgear-belltemple"
+    },
+    {
+        "from": "sohl-sohl-miscgear-belltiny",
+        "to": "kethira-sohl-miscgear-belltiny"
+    },
+    {
+        "from": "sohl-sohl-miscgear-beltwaist",
+        "to": "kethira-sohl-miscgear-beltwaist"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bench",
+        "to": "kethira-sohl-miscgear-bench"
+    },
+    {
+        "from": "sohl-sohl-miscgear-berries",
+        "to": "kethira-sohl-miscgear-berries"
+    },
+    {
+        "from": "sohl-sohl-miscgear-blacksmkit",
+        "to": "kethira-sohl-miscgear-blacksmkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-blankethorse",
+        "to": "kethira-sohl-miscgear-blankethorse"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bloodstone",
+        "to": "kethira-sohl-miscgear-bloodstone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-blotsand",
+        "to": "kethira-sohl-miscgear-blotsand"
+    },
+    {
+        "from": "sohl-sohl-miscgear-boneforcar",
+        "to": "kethira-sohl-miscgear-boneforcar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bonehorn",
+        "to": "kethira-sohl-miscgear-bonehorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bookbase",
+        "to": "kethira-sohl-miscgear-bookbase"
+    },
+    {
+        "from": "sohl-sohl-miscgear-booktrvl",
+        "to": "kethira-sohl-miscgear-booktrvl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bowcase",
+        "to": "kethira-sohl-miscgear-bowcase"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bowlcer",
+        "to": "kethira-sohl-miscgear-bowlcer"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bowlcopper",
+        "to": "kethira-sohl-miscgear-bowlcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bowlpewter",
+        "to": "kethira-sohl-miscgear-bowlpewter"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brandingir",
+        "to": "kethira-sohl-miscgear-brandingir"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brass",
+        "to": "kethira-sohl-miscgear-brass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brazier",
+        "to": "kethira-sohl-miscgear-brazier"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brdydrm",
+        "to": "kethira-sohl-miscgear-brdydrm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brdykeg",
+        "to": "kethira-sohl-miscgear-brdykeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-brdypt",
+        "to": "kethira-sohl-miscgear-brdypt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-breadryelo",
+        "to": "kethira-sohl-miscgear-breadryelo"
+    },
+    {
+        "from": "sohl-sohl-miscgear-breadwheat",
+        "to": "kethira-sohl-miscgear-breadwheat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bridle",
+        "to": "kethira-sohl-miscgear-bridle"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bronze",
+        "to": "kethira-sohl-miscgear-bronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochbone",
+        "to": "kethira-sohl-miscgear-broochbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochbronze",
+        "to": "kethira-sohl-miscgear-broochbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochcopper",
+        "to": "kethira-sohl-miscgear-broochcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochgold",
+        "to": "kethira-sohl-miscgear-broochgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochhorn",
+        "to": "kethira-sohl-miscgear-broochhorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochivory",
+        "to": "kethira-sohl-miscgear-broochivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-broochsilver",
+        "to": "kethira-sohl-miscgear-broochsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-bswax",
+        "to": "kethira-sohl-miscgear-bswax"
+    },
+    {
+        "from": "sohl-sohl-miscgear-buckram",
+        "to": "kethira-sohl-miscgear-buckram"
+    },
+    {
+        "from": "sohl-sohl-miscgear-buns",
+        "to": "kethira-sohl-miscgear-buns"
+    },
+    {
+        "from": "sohl-sohl-miscgear-butter",
+        "to": "kethira-sohl-miscgear-butter"
+    },
+    {
+        "from": "sohl-sohl-miscgear-buttonspac",
+        "to": "kethira-sohl-miscgear-buttonspac"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cabbage",
+        "to": "kethira-sohl-miscgear-cabbage"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cageironla",
+        "to": "kethira-sohl-miscgear-cageironla"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cageironme",
+        "to": "kethira-sohl-miscgear-cageironme"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cageironsm",
+        "to": "kethira-sohl-miscgear-cageironsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cagewoodlg",
+        "to": "kethira-sohl-miscgear-cagewoodlg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cagewoodsm",
+        "to": "kethira-sohl-miscgear-cagewoodsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-caltropsca",
+        "to": "kethira-sohl-miscgear-caltropsca"
+    },
+    {
+        "from": "sohl-sohl-miscgear-candlecali",
+        "to": "kethira-sohl-miscgear-candlecali"
+    },
+    {
+        "from": "sohl-sohl-miscgear-candlehold",
+        "to": "kethira-sohl-miscgear-candlehold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-candlesbee",
+        "to": "kethira-sohl-miscgear-candlesbee"
+    },
+    {
+        "from": "sohl-sohl-miscgear-candlestal",
+        "to": "kethira-sohl-miscgear-candlestal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-candlestic",
+        "to": "kethira-sohl-miscgear-candlestic"
+    },
+    {
+        "from": "sohl-sohl-miscgear-carnelianc",
+        "to": "kethira-sohl-miscgear-carnelianc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-carpentryk",
+        "to": "kethira-sohl-miscgear-carpentryk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-carpetwool",
+        "to": "kethira-sohl-miscgear-carpetwool"
+    },
+    {
+        "from": "sohl-sohl-miscgear-carrots",
+        "to": "kethira-sohl-miscgear-carrots"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cauldrontr",
+        "to": "kethira-sohl-miscgear-cauldrontr"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cdrkeg",
+        "to": "kethira-sohl-miscgear-cdrkeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cdrpt",
+        "to": "kethira-sohl-miscgear-cdrpt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chainheavy",
+        "to": "kethira-sohl-miscgear-chainheavy"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chainlight",
+        "to": "kethira-sohl-miscgear-chainlight"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chair",
+        "to": "kethira-sohl-miscgear-chair"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chalkbulk",
+        "to": "kethira-sohl-miscgear-chalkbulk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chalkpowde",
+        "to": "kethira-sohl-miscgear-chalkpowde"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chalkstick",
+        "to": "kethira-sohl-miscgear-chalkstick"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cheese",
+        "to": "kethira-sohl-miscgear-cheese"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cherries",
+        "to": "kethira-sohl-miscgear-cherries"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chicken",
+        "to": "kethira-sohl-miscgear-chicken"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chime",
+        "to": "kethira-sohl-miscgear-chime"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chisel",
+        "to": "kethira-sohl-miscgear-chisel"
+    },
+    {
+        "from": "sohl-sohl-miscgear-chrysolite",
+        "to": "kethira-sohl-miscgear-chrysolite"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletbone",
+        "to": "kethira-sohl-miscgear-circletbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletbronze",
+        "to": "kethira-sohl-miscgear-circletbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletcopper",
+        "to": "kethira-sohl-miscgear-circletcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletgold",
+        "to": "kethira-sohl-miscgear-circletgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circlethorn",
+        "to": "kethira-sohl-miscgear-circlethorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletivory",
+        "to": "kethira-sohl-miscgear-circletivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-circletsilver",
+        "to": "kethira-sohl-miscgear-circletsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-clappersbo",
+        "to": "kethira-sohl-miscgear-clappersbo"
+    },
+    {
+        "from": "sohl-sohl-miscgear-climbkit",
+        "to": "kethira-sohl-miscgear-climbkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cloth",
+        "to": "kethira-sohl-miscgear-cloth"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cod",
+        "to": "kethira-sohl-miscgear-cod"
+    },
+    {
+        "from": "sohl-sohl-miscgear-coinbalanc",
+        "to": "kethira-sohl-miscgear-coinbalanc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cookkit",
+        "to": "kethira-sohl-miscgear-cookkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-copper",
+        "to": "kethira-sohl-miscgear-copper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-copperbron",
+        "to": "kethira-sohl-miscgear-copperbron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-crab",
+        "to": "kethira-sohl-miscgear-crab"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cream",
+        "to": "kethira-sohl-miscgear-cream"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cupcopper",
+        "to": "kethira-sohl-miscgear-cupcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cuppewter",
+        "to": "kethira-sohl-miscgear-cuppewter"
+    },
+    {
+        "from": "sohl-sohl-miscgear-cupwood",
+        "to": "kethira-sohl-miscgear-cupwood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-curds",
+        "to": "kethira-sohl-miscgear-curds"
+    },
+    {
+        "from": "sohl-sohl-miscgear-diamondcut",
+        "to": "kethira-sohl-miscgear-diamondcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dicepackof",
+        "to": "kethira-sohl-miscgear-dicepackof"
+    },
+    {
+        "from": "sohl-sohl-miscgear-disgkit",
+        "to": "kethira-sohl-miscgear-disgkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-drumbass",
+        "to": "kethira-sohl-miscgear-drumbass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-drumhand",
+        "to": "kethira-sohl-miscgear-drumhand"
+    },
+    {
+        "from": "sohl-sohl-miscgear-duck",
+        "to": "kethira-sohl-miscgear-duck"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dulcimer",
+        "to": "kethira-sohl-miscgear-dulcimer"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyeblk",
+        "to": "kethira-sohl-miscgear-dyeblk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyedrgn",
+        "to": "kethira-sohl-miscgear-dyedrgn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyefst",
+        "to": "kethira-sohl-miscgear-dyefst"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyeindg",
+        "to": "kethira-sohl-miscgear-dyeindg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyenut",
+        "to": "kethira-sohl-miscgear-dyenut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyeochr",
+        "to": "kethira-sohl-miscgear-dyeochr"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyesfrn",
+        "to": "kethira-sohl-miscgear-dyesfrn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-dyetzch",
+        "to": "kethira-sohl-miscgear-dyetzch"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringsbone",
+        "to": "kethira-sohl-miscgear-earringsbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringsbronze",
+        "to": "kethira-sohl-miscgear-earringsbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringscopper",
+        "to": "kethira-sohl-miscgear-earringscopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringsgold",
+        "to": "kethira-sohl-miscgear-earringsgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringshorn",
+        "to": "kethira-sohl-miscgear-earringshorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringsivory",
+        "to": "kethira-sohl-miscgear-earringsivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringssilver",
+        "to": "kethira-sohl-miscgear-earringssilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-earringswood",
+        "to": "kethira-sohl-miscgear-earringswood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-eels",
+        "to": "kethira-sohl-miscgear-eels"
+    },
+    {
+        "from": "sohl-sohl-miscgear-eggs",
+        "to": "kethira-sohl-miscgear-eggs"
+    },
+    {
+        "from": "sohl-sohl-miscgear-emeraldcut",
+        "to": "kethira-sohl-miscgear-emeraldcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-feathers",
+        "to": "kethira-sohl-miscgear-feathers"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fetters",
+        "to": "kethira-sohl-miscgear-fetters"
+    },
+    {
+        "from": "sohl-sohl-miscgear-filemetal",
+        "to": "kethira-sohl-miscgear-filemetal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fishgkit",
+        "to": "kethira-sohl-miscgear-fishgkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fishinglin",
+        "to": "kethira-sohl-miscgear-fishinglin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-flax",
+        "to": "kethira-sohl-miscgear-flax"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fleece",
+        "to": "kethira-sohl-miscgear-fleece"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fletchkit",
+        "to": "kethira-sohl-miscgear-fletchkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-flourbarle",
+        "to": "kethira-sohl-miscgear-flourbarle"
+    },
+    {
+        "from": "sohl-sohl-miscgear-flourrye",
+        "to": "kethira-sohl-miscgear-flourrye"
+    },
+    {
+        "from": "sohl-sohl-miscgear-flourwheat",
+        "to": "kethira-sohl-miscgear-flourwheat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-fluteiron",
+        "to": "kethira-sohl-miscgear-fluteiron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-flutewoode",
+        "to": "kethira-sohl-miscgear-flutewoode"
+    },
+    {
+        "from": "sohl-sohl-miscgear-frtns",
+        "to": "kethira-sohl-miscgear-frtns"
+    },
+    {
+        "from": "sohl-sohl-miscgear-garlic",
+        "to": "kethira-sohl-miscgear-garlic"
+    },
+    {
+        "from": "sohl-sohl-miscgear-garnetcut",
+        "to": "kethira-sohl-miscgear-garnetcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-glass",
+        "to": "kethira-sohl-miscgear-glass"
+    },
+    {
         "from": "sohl-sohl-miscgear-gldcrwn",
         "to": "kethira-sohl-miscgear-gldcrwn"
     },
     {
+        "from": "sohl-sohl-miscgear-gluept",
+        "to": "kethira-sohl-miscgear-gluept"
+    },
+    {
+        "from": "sohl-sohl-miscgear-goat",
+        "to": "kethira-sohl-miscgear-goat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gobletglas",
+        "to": "kethira-sohl-miscgear-gobletglas"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gobletpewt",
+        "to": "kethira-sohl-miscgear-gobletpewt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gold",
+        "to": "kethira-sohl-miscgear-gold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-goose",
+        "to": "kethira-sohl-miscgear-goose"
+    },
+    {
+        "from": "sohl-sohl-miscgear-grapes",
+        "to": "kethira-sohl-miscgear-grapes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-grease",
+        "to": "kethira-sohl-miscgear-grease"
+    },
+    {
+        "from": "sohl-sohl-miscgear-grimoire",
+        "to": "kethira-sohl-miscgear-grimoire"
+    },
+    {
+        "from": "sohl-sohl-miscgear-grindstone",
+        "to": "kethira-sohl-miscgear-grindstone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-groomkit",
+        "to": "kethira-sohl-miscgear-groomkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-groomkitcom",
+        "to": "kethira-sohl-miscgear-groomkitcom"
+    },
+    {
+        "from": "sohl-sohl-miscgear-groomkitnob",
+        "to": "kethira-sohl-miscgear-groomkitnob"
+    },
+    {
+        "from": "sohl-sohl-miscgear-grphook",
+        "to": "kethira-sohl-miscgear-grphook"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gwinecup",
+        "to": "kethira-sohl-miscgear-gwinecup"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gwinehgsh",
+        "to": "kethira-sohl-miscgear-gwinehgsh"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gwinekeg",
+        "to": "kethira-sohl-miscgear-gwinekeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-gwinept",
+        "to": "kethira-sohl-miscgear-gwinept"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ham",
+        "to": "kethira-sohl-miscgear-ham"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hammer",
+        "to": "kethira-sohl-miscgear-hammer"
+    },
+    {
+        "from": "sohl-sohl-miscgear-handdrill",
+        "to": "kethira-sohl-miscgear-handdrill"
+    },
+    {
+        "from": "sohl-sohl-miscgear-harnesshor",
+        "to": "kethira-sohl-miscgear-harnesshor"
+    },
+    {
+        "from": "sohl-sohl-miscgear-harnessox",
+        "to": "kethira-sohl-miscgear-harnessox"
+    },
+    {
+        "from": "sohl-sohl-miscgear-harpaeolia",
+        "to": "kethira-sohl-miscgear-harpaeolia"
+    },
+    {
+        "from": "sohl-sohl-miscgear-harpjarind",
+        "to": "kethira-sohl-miscgear-harpjarind"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hay",
+        "to": "kethira-sohl-miscgear-hay"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hdwkkit",
+        "to": "kethira-sohl-miscgear-hdwkkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-herbkit",
+        "to": "kethira-sohl-miscgear-herbkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-herring",
+        "to": "kethira-sohl-miscgear-herring"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidebeaver",
+        "to": "kethira-sohl-miscgear-hidebeaver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidecalf",
+        "to": "kethira-sohl-miscgear-hidecalf"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidecow",
+        "to": "kethira-sohl-miscgear-hidecow"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidedeer",
+        "to": "kethira-sohl-miscgear-hidedeer"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideelk",
+        "to": "kethira-sohl-miscgear-hideelk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideermine",
+        "to": "kethira-sohl-miscgear-hideermine"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideexotic",
+        "to": "kethira-sohl-miscgear-hideexotic"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidehorse",
+        "to": "kethira-sohl-miscgear-hidehorse"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidekiplar",
+        "to": "kethira-sohl-miscgear-hidekiplar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidelambsk",
+        "to": "kethira-sohl-miscgear-hidelambsk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideotterw",
+        "to": "kethira-sohl-miscgear-hideotterw"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideox",
+        "to": "kethira-sohl-miscgear-hideox"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidepig",
+        "to": "kethira-sohl-miscgear-hidepig"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hiderabbit",
+        "to": "kethira-sohl-miscgear-hiderabbit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidereinde",
+        "to": "kethira-sohl-miscgear-hidereinde"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hideseal",
+        "to": "kethira-sohl-miscgear-hideseal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hidesheep",
+        "to": "kethira-sohl-miscgear-hidesheep"
+    },
+    {
+        "from": "sohl-sohl-miscgear-holysymbrass",
+        "to": "kethira-sohl-miscgear-holysymbrass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-holysymgold",
+        "to": "kethira-sohl-miscgear-holysymgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-holysymiron",
+        "to": "kethira-sohl-miscgear-holysymiron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-holysymsilver",
+        "to": "kethira-sohl-miscgear-holysymsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-holysymwood",
+        "to": "kethira-sohl-miscgear-holysymwood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-homespun",
+        "to": "kethira-sohl-miscgear-homespun"
+    },
+    {
+        "from": "sohl-sohl-miscgear-honeyjar",
+        "to": "kethira-sohl-miscgear-honeyjar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-honeypot",
+        "to": "kethira-sohl-miscgear-honeypot"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hornbonehu",
+        "to": "kethira-sohl-miscgear-hornbonehu"
+    },
+    {
+        "from": "sohl-sohl-miscgear-horndrinki",
+        "to": "kethira-sohl-miscgear-horndrinki"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hornfanfar",
+        "to": "kethira-sohl-miscgear-hornfanfar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hornforcar",
+        "to": "kethira-sohl-miscgear-hornforcar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hornhuntin",
+        "to": "kethira-sohl-miscgear-hornhuntin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hornmusica",
+        "to": "kethira-sohl-miscgear-hornmusica"
+    },
+    {
+        "from": "sohl-sohl-miscgear-horsemeat",
+        "to": "kethira-sohl-miscgear-horsemeat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-horseshoe",
+        "to": "kethira-sohl-miscgear-horseshoe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hourglass",
+        "to": "kethira-sohl-miscgear-hourglass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hvybdrl",
+        "to": "kethira-sohl-miscgear-hvybdrl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-hvyblkt",
+        "to": "kethira-sohl-miscgear-hvyblkt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-iconcrmcsm",
+        "to": "kethira-sohl-miscgear-iconcrmcsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-iconstnsm",
+        "to": "kethira-sohl-miscgear-iconstnsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-iconwdlg",
+        "to": "kethira-sohl-miscgear-iconwdlg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-iconwdsm",
+        "to": "kethira-sohl-miscgear-iconwdsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-incense",
+        "to": "kethira-sohl-miscgear-incense"
+    },
+    {
+        "from": "sohl-sohl-miscgear-inkblk",
+        "to": "kethira-sohl-miscgear-inkblk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-inkblu",
+        "to": "kethira-sohl-miscgear-inkblu"
+    },
+    {
+        "from": "sohl-sohl-miscgear-inkbrn",
+        "to": "kethira-sohl-miscgear-inkbrn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-inkgrn",
+        "to": "kethira-sohl-miscgear-inkgrn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-inkred",
+        "to": "kethira-sohl-miscgear-inkred"
+    },
+    {
+        "from": "sohl-sohl-miscgear-iron",
+        "to": "kethira-sohl-miscgear-iron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ivory",
+        "to": "kethira-sohl-miscgear-ivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-jade",
+        "to": "kethira-sohl-miscgear-jade"
+    },
+    {
+        "from": "sohl-sohl-miscgear-jankorezcu",
+        "to": "kethira-sohl-miscgear-jankorezcu"
+    },
+    {
+        "from": "sohl-sohl-miscgear-jetcut",
+        "to": "kethira-sohl-miscgear-jetcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-jewelerskt",
+        "to": "kethira-sohl-miscgear-jewelerskt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-jewelerssc",
+        "to": "kethira-sohl-miscgear-jewelerssc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-keys",
+        "to": "kethira-sohl-miscgear-keys"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ladder8",
+        "to": "kethira-sohl-miscgear-ladder8"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ladlecoppe",
+        "to": "kethira-sohl-miscgear-ladlecoppe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lamb",
+        "to": "kethira-sohl-miscgear-lamb"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lard",
+        "to": "kethira-sohl-miscgear-lard"
+    },
+    {
+        "from": "sohl-sohl-miscgear-leash",
+        "to": "kethira-sohl-miscgear-leash"
+    },
+    {
+        "from": "sohl-sohl-miscgear-leathertan",
+        "to": "kethira-sohl-miscgear-leathertan"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lenses",
+        "to": "kethira-sohl-miscgear-lenses"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lentils",
+        "to": "kethira-sohl-miscgear-lentils"
+    },
+    {
+        "from": "sohl-sohl-miscgear-limestonep",
+        "to": "kethira-sohl-miscgear-limestonep"
+    },
+    {
+        "from": "sohl-sohl-miscgear-linen",
+        "to": "kethira-sohl-miscgear-linen"
+    },
+    {
+        "from": "sohl-sohl-miscgear-litebdrl",
+        "to": "kethira-sohl-miscgear-litebdrl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-liteblkt",
+        "to": "kethira-sohl-miscgear-liteblkt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lkcrftkt",
+        "to": "kethira-sohl-miscgear-lkcrftkt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lkpickkit",
+        "to": "kethira-sohl-miscgear-lkpickkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockdoorhe",
+        "to": "kethira-sohl-miscgear-lockdoorhe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockdoorla",
+        "to": "kethira-sohl-miscgear-lockdoorla"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockdoorsm",
+        "to": "kethira-sohl-miscgear-lockdoorsm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockminiat",
+        "to": "kethira-sohl-miscgear-lockminiat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockpadloc",
+        "to": "kethira-sohl-miscgear-lockpadloc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lockpadloc2",
+        "to": "kethira-sohl-miscgear-lockpadloc2"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lute",
+        "to": "kethira-sohl-miscgear-lute"
+    },
+    {
+        "from": "sohl-sohl-miscgear-lyre",
+        "to": "kethira-sohl-miscgear-lyre"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mackerel",
+        "to": "kethira-sohl-miscgear-mackerel"
+    },
+    {
+        "from": "sohl-sohl-miscgear-map",
+        "to": "kethira-sohl-miscgear-map"
+    },
+    {
+        "from": "sohl-sohl-miscgear-marblesgla",
+        "to": "kethira-sohl-miscgear-marblesgla"
+    },
+    {
+        "from": "sohl-sohl-miscgear-masonkit",
+        "to": "kethira-sohl-miscgear-masonkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mdkeg",
+        "to": "kethira-sohl-miscgear-mdkeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mdpt",
+        "to": "kethira-sohl-miscgear-mdpt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-medsupil",
+        "to": "kethira-sohl-miscgear-medsupil"
+    },
+    {
+        "from": "sohl-sohl-miscgear-metalwrktl",
+        "to": "kethira-sohl-miscgear-metalwrktl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-milkcow",
+        "to": "kethira-sohl-miscgear-milkcow"
+    },
+    {
+        "from": "sohl-sohl-miscgear-milkgoat",
+        "to": "kethira-sohl-miscgear-milkgoat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-milksheep",
+        "to": "kethira-sohl-miscgear-milksheep"
+    },
+    {
+        "from": "sohl-sohl-miscgear-millstone",
+        "to": "kethira-sohl-miscgear-millstone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mirrorbron",
+        "to": "kethira-sohl-miscgear-mirrorbron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mirroriron",
+        "to": "kethira-sohl-miscgear-mirroriron"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mithral",
+        "to": "kethira-sohl-miscgear-mithral"
+    },
+    {
+        "from": "sohl-sohl-miscgear-moonstonec",
+        "to": "kethira-sohl-miscgear-moonstonec"
+    },
+    {
+        "from": "sohl-sohl-miscgear-mutton",
+        "to": "kethira-sohl-miscgear-mutton"
+    },
+    {
+        "from": "sohl-sohl-miscgear-muzzle",
+        "to": "kethira-sohl-miscgear-muzzle"
+    },
+    {
+        "from": "sohl-sohl-miscgear-nailspacko",
+        "to": "kethira-sohl-miscgear-nailspacko"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacebone",
+        "to": "kethira-sohl-miscgear-necklacebone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacebronze",
+        "to": "kethira-sohl-miscgear-necklacebronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacecopper",
+        "to": "kethira-sohl-miscgear-necklacecopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacegold",
+        "to": "kethira-sohl-miscgear-necklacegold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacehorn",
+        "to": "kethira-sohl-miscgear-necklacehorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklaceivory",
+        "to": "kethira-sohl-miscgear-necklaceivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacesilver",
+        "to": "kethira-sohl-miscgear-necklacesilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-necklacewood",
+        "to": "kethira-sohl-miscgear-necklacewood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-netweighte",
+        "to": "kethira-sohl-miscgear-netweighte"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oatcakes",
+        "to": "kethira-sohl-miscgear-oatcakes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oatmeal",
+        "to": "kethira-sohl-miscgear-oatmeal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oats",
+        "to": "kethira-sohl-miscgear-oats"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ocarinaflu",
+        "to": "kethira-sohl-miscgear-ocarinaflu"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oilcinnamon",
+        "to": "kethira-sohl-miscgear-oilcinnamon"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oilcook",
+        "to": "kethira-sohl-miscgear-oilcook"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oillamp",
+        "to": "kethira-sohl-miscgear-oillamp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oilmyrtle",
+        "to": "kethira-sohl-miscgear-oilmyrtle"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oilrose",
+        "to": "kethira-sohl-miscgear-oilrose"
+    },
+    {
+        "from": "sohl-sohl-miscgear-olives",
+        "to": "kethira-sohl-miscgear-olives"
+    },
+    {
+        "from": "sohl-sohl-miscgear-onyxcut",
+        "to": "kethira-sohl-miscgear-onyxcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-opalcut",
+        "to": "kethira-sohl-miscgear-opalcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-oysters",
+        "to": "kethira-sohl-miscgear-oysters"
+    },
+    {
+        "from": "sohl-sohl-miscgear-paintperga",
+        "to": "kethira-sohl-miscgear-paintperga"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pancopperl",
+        "to": "kethira-sohl-miscgear-pancopperl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pancopperm",
+        "to": "kethira-sohl-miscgear-pancopperm"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pancoppers",
+        "to": "kethira-sohl-miscgear-pancoppers"
+    },
+    {
+        "from": "sohl-sohl-miscgear-parchment",
+        "to": "kethira-sohl-miscgear-parchment"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pearlcut",
+        "to": "kethira-sohl-miscgear-pearlcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pears",
+        "to": "kethira-sohl-miscgear-pears"
+    },
+    {
+        "from": "sohl-sohl-miscgear-peascrate",
+        "to": "kethira-sohl-miscgear-peascrate"
+    },
+    {
         "from": "sohl-sohl-miscgear-pence",
         "to": "kethira-sohl-miscgear-pence"
+    },
+    {
+        "from": "sohl-sohl-miscgear-penmetal",
+        "to": "kethira-sohl-miscgear-penmetal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-penquill",
+        "to": "kethira-sohl-miscgear-penquill"
+    },
+    {
+        "from": "sohl-sohl-miscgear-penwood",
+        "to": "kethira-sohl-miscgear-penwood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-perfumecheap",
+        "to": "kethira-sohl-miscgear-perfumecheap"
+    },
+    {
+        "from": "sohl-sohl-miscgear-perfumefine",
+        "to": "kethira-sohl-miscgear-perfumefine"
+    },
+    {
+        "from": "sohl-sohl-miscgear-perfumetypical",
+        "to": "kethira-sohl-miscgear-perfumetypical"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pewter",
+        "to": "kethira-sohl-miscgear-pewter"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pheasant",
+        "to": "kethira-sohl-miscgear-pheasant"
+    },
+    {
+        "from": "sohl-sohl-miscgear-piefruit",
+        "to": "kethira-sohl-miscgear-piefruit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-piemeat",
+        "to": "kethira-sohl-miscgear-piemeat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pigeon",
+        "to": "kethira-sohl-miscgear-pigeon"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pike",
+        "to": "kethira-sohl-miscgear-pike"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pilotinstr",
+        "to": "kethira-sohl-miscgear-pilotinstr"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pipes",
+        "to": "kethira-sohl-miscgear-pipes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pipesmokin",
+        "to": "kethira-sohl-miscgear-pipesmokin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pipewd",
+        "to": "kethira-sohl-miscgear-pipewd"
+    },
+    {
+        "from": "sohl-sohl-miscgear-piton",
+        "to": "kethira-sohl-miscgear-piton"
+    },
+    {
+        "from": "sohl-sohl-miscgear-platecer",
+        "to": "kethira-sohl-miscgear-platecer"
+    },
+    {
+        "from": "sohl-sohl-miscgear-platepewte",
+        "to": "kethira-sohl-miscgear-platepewte"
+    },
+    {
+        "from": "sohl-sohl-miscgear-platetin",
+        "to": "kethira-sohl-miscgear-platetin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ploughshare",
+        "to": "kethira-sohl-miscgear-ploughshare"
+    },
+    {
+        "from": "sohl-sohl-miscgear-plums",
+        "to": "kethira-sohl-miscgear-plums"
+    },
+    {
+        "from": "sohl-sohl-miscgear-pork",
+        "to": "kethira-sohl-miscgear-pork"
+    },
+    {
+        "from": "sohl-sohl-miscgear-quartzcut",
+        "to": "kethira-sohl-miscgear-quartzcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rabbit",
+        "to": "kethira-sohl-miscgear-rabbit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-raisins",
+        "to": "kethira-sohl-miscgear-raisins"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringbone",
+        "to": "kethira-sohl-miscgear-ringbone"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringbronze",
+        "to": "kethira-sohl-miscgear-ringbronze"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringcopper",
+        "to": "kethira-sohl-miscgear-ringcopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringgold",
+        "to": "kethira-sohl-miscgear-ringgold"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringhorn",
+        "to": "kethira-sohl-miscgear-ringhorn"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringivory",
+        "to": "kethira-sohl-miscgear-ringivory"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringsilver",
+        "to": "kethira-sohl-miscgear-ringsilver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-ringwood",
+        "to": "kethira-sohl-miscgear-ringwood"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope12hemp",
+        "to": "kethira-sohl-miscgear-rope12hemp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope12silk",
+        "to": "kethira-sohl-miscgear-rope12silk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope14silk",
+        "to": "kethira-sohl-miscgear-rope14silk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope1hempp",
+        "to": "kethira-sohl-miscgear-rope1hempp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope2hempp",
+        "to": "kethira-sohl-miscgear-rope2hempp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rope3hempp",
+        "to": "kethira-sohl-miscgear-rope3hempp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rubycut",
+        "to": "kethira-sohl-miscgear-rubycut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-russet",
+        "to": "kethira-sohl-miscgear-russet"
+    },
+    {
+        "from": "sohl-sohl-miscgear-rye",
+        "to": "kethira-sohl-miscgear-rye"
+    },
+    {
+        "from": "sohl-sohl-miscgear-saddleridi",
+        "to": "kethira-sohl-miscgear-saddleridi"
+    },
+    {
+        "from": "sohl-sohl-miscgear-saddlewar",
+        "to": "kethira-sohl-miscgear-saddlewar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-salmon",
+        "to": "kethira-sohl-miscgear-salmon"
+    },
+    {
+        "from": "sohl-sohl-miscgear-saltbag",
+        "to": "kethira-sohl-miscgear-saltbag"
+    },
+    {
+        "from": "sohl-sohl-miscgear-saltrock",
+        "to": "kethira-sohl-miscgear-saltrock"
+    },
+    {
+        "from": "sohl-sohl-miscgear-saltsack",
+        "to": "kethira-sohl-miscgear-saltsack"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sapphirecu",
+        "to": "kethira-sohl-miscgear-sapphirecu"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scabbard",
+        "to": "kethira-sohl-miscgear-scabbard"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scalesweig",
+        "to": "kethira-sohl-miscgear-scalesweig"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scallions",
+        "to": "kethira-sohl-miscgear-scallions"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scones",
+        "to": "kethira-sohl-miscgear-scones"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scribekit",
+        "to": "kethira-sohl-miscgear-scribekit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-scythe",
+        "to": "kethira-sohl-miscgear-scythe"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sealsignat",
+        "to": "kethira-sohl-miscgear-sealsignat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-seaweeddol",
+        "to": "kethira-sohl-miscgear-seaweeddol"
+    },
+    {
+        "from": "sohl-sohl-miscgear-serge",
+        "to": "kethira-sohl-miscgear-serge"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sewkit",
+        "to": "kethira-sohl-miscgear-sewkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-silk",
+        "to": "kethira-sohl-miscgear-silk"
+    },
+    {
+        "from": "sohl-sohl-miscgear-silver",
+        "to": "kethira-sohl-miscgear-silver"
+    },
+    {
+        "from": "sohl-sohl-miscgear-soap",
+        "to": "kethira-sohl-miscgear-soap"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spade",
+        "to": "kethira-sohl-miscgear-spade"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spannerlever",
+        "to": "kethira-sohl-miscgear-spannerlever"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spannerwindlass",
+        "to": "kethira-sohl-miscgear-spannerwindlass"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spigot",
+        "to": "kethira-sohl-miscgear-spigot"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spikes",
+        "to": "kethira-sohl-miscgear-spikes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spinelcut",
+        "to": "kethira-sohl-miscgear-spinelcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spitandsta",
+        "to": "kethira-sohl-miscgear-spitandsta"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sponge",
+        "to": "kethira-sohl-miscgear-sponge"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spoonpewte",
+        "to": "kethira-sohl-miscgear-spoonpewte"
+    },
+    {
+        "from": "sohl-sohl-miscgear-spurs",
+        "to": "kethira-sohl-miscgear-spurs"
+    },
+    {
+        "from": "sohl-sohl-miscgear-stdrtns",
+        "to": "kethira-sohl-miscgear-stdrtns"
+    },
+    {
+        "from": "sohl-sohl-miscgear-steel",
+        "to": "kethira-sohl-miscgear-steel"
+    },
+    {
+        "from": "sohl-sohl-miscgear-stlkhzr",
+        "to": "kethira-sohl-miscgear-stlkhzr"
+    },
+    {
+        "from": "sohl-sohl-miscgear-stonefine",
+        "to": "kethira-sohl-miscgear-stonefine"
+    },
+    {
+        "from": "sohl-sohl-miscgear-stonemarbl",
+        "to": "kethira-sohl-miscgear-stonemarbl"
+    },
+    {
+        "from": "sohl-sohl-miscgear-stonerough",
+        "to": "kethira-sohl-miscgear-stonerough"
+    },
+    {
+        "from": "sohl-sohl-miscgear-straw",
+        "to": "kethira-sohl-miscgear-straw"
+    },
+    {
+        "from": "sohl-sohl-miscgear-string",
+        "to": "kethira-sohl-miscgear-string"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sugar",
+        "to": "kethira-sohl-miscgear-sugar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-sundialbro",
+        "to": "kethira-sohl-miscgear-sundialbro"
+    },
+    {
+        "from": "sohl-sohl-miscgear-surgkit",
+        "to": "kethira-sohl-miscgear-surgkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-swan",
+        "to": "kethira-sohl-miscgear-swan"
+    },
+    {
+        "from": "sohl-sohl-miscgear-table",
+        "to": "kethira-sohl-miscgear-table"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tackkit",
+        "to": "kethira-sohl-miscgear-tackkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tacklebloc",
+        "to": "kethira-sohl-miscgear-tacklebloc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-talc",
+        "to": "kethira-sohl-miscgear-talc"
+    },
+    {
+        "from": "sohl-sohl-miscgear-talcrough",
+        "to": "kethira-sohl-miscgear-talcrough"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tankardpew",
+        "to": "kethira-sohl-miscgear-tankardpew"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tar",
+        "to": "kethira-sohl-miscgear-tar"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tarpaulin",
+        "to": "kethira-sohl-miscgear-tarpaulin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tea",
+        "to": "kethira-sohl-miscgear-tea"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tentconica",
+        "to": "kethira-sohl-miscgear-tentconica"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tentdome",
+        "to": "kethira-sohl-miscgear-tentdome"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tentmilita",
+        "to": "kethira-sohl-miscgear-tentmilita"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tentridged",
+        "to": "kethira-sohl-miscgear-tentridged"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tentridged2",
+        "to": "kethira-sohl-miscgear-tentridged2"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tin",
+        "to": "kethira-sohl-miscgear-tin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tndrbx",
+        "to": "kethira-sohl-miscgear-tndrbx"
+    },
+    {
+        "from": "sohl-sohl-miscgear-tomatoes",
+        "to": "kethira-sohl-miscgear-tomatoes"
+    },
+    {
+        "from": "sohl-sohl-miscgear-topazcut",
+        "to": "kethira-sohl-miscgear-topazcut"
+    },
+    {
+        "from": "sohl-sohl-miscgear-torch",
+        "to": "kethira-sohl-miscgear-torch"
+    },
+    {
+        "from": "sohl-sohl-miscgear-traphuntin",
+        "to": "kethira-sohl-miscgear-traphuntin"
+    },
+    {
+        "from": "sohl-sohl-miscgear-traphuntin2",
+        "to": "kethira-sohl-miscgear-traphuntin2"
+    },
+    {
+        "from": "sohl-sohl-miscgear-trout",
+        "to": "kethira-sohl-miscgear-trout"
+    },
+    {
+        "from": "sohl-sohl-miscgear-twineper10",
+        "to": "kethira-sohl-miscgear-twineper10"
+    },
+    {
+        "from": "sohl-sohl-miscgear-veal",
+        "to": "kethira-sohl-miscgear-veal"
+    },
+    {
+        "from": "sohl-sohl-miscgear-vellumperp",
+        "to": "kethira-sohl-miscgear-vellumperp"
+    },
+    {
+        "from": "sohl-sohl-miscgear-velvet",
+        "to": "kethira-sohl-miscgear-velvet"
+    },
+    {
+        "from": "sohl-sohl-miscgear-venison",
+        "to": "kethira-sohl-miscgear-venison"
+    },
+    {
+        "from": "sohl-sohl-miscgear-vetches",
+        "to": "kethira-sohl-miscgear-vetches"
+    },
+    {
+        "from": "sohl-sohl-miscgear-waxsealing",
+        "to": "kethira-sohl-miscgear-waxsealing"
+    },
+    {
+        "from": "sohl-sohl-miscgear-waxtablet",
+        "to": "kethira-sohl-miscgear-waxtablet"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wedgesplit",
+        "to": "kethira-sohl-miscgear-wedgesplit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wedgestayi",
+        "to": "kethira-sohl-miscgear-wedgestayi"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wheat",
+        "to": "kethira-sohl-miscgear-wheat"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wheel",
+        "to": "kethira-sohl-miscgear-wheel"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wheelbarrow",
+        "to": "kethira-sohl-miscgear-wheelbarrow"
+    },
+    {
+        "from": "sohl-sohl-miscgear-winecup",
+        "to": "kethira-sohl-miscgear-winecup"
+    },
+    {
+        "from": "sohl-sohl-miscgear-winehgsh",
+        "to": "kethira-sohl-miscgear-winehgsh"
+    },
+    {
+        "from": "sohl-sohl-miscgear-winekeg",
+        "to": "kethira-sohl-miscgear-winekeg"
+    },
+    {
+        "from": "sohl-sohl-miscgear-winept",
+        "to": "kethira-sohl-miscgear-winept"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wirecopper",
+        "to": "kethira-sohl-miscgear-wirecopper"
+    },
+    {
+        "from": "sohl-sohl-miscgear-woodwrkkit",
+        "to": "kethira-sohl-miscgear-woodwrkkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-woolraw",
+        "to": "kethira-sohl-miscgear-woolraw"
+    },
+    {
+        "from": "sohl-sohl-miscgear-worsted",
+        "to": "kethira-sohl-miscgear-worsted"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wpnsmkit",
+        "to": "kethira-sohl-miscgear-wpnsmkit"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wpnsup",
+        "to": "kethira-sohl-miscgear-wpnsup"
+    },
+    {
+        "from": "sohl-sohl-miscgear-wtr1pt",
+        "to": "kethira-sohl-miscgear-wtr1pt"
+    },
+    {
+        "from": "sohl-sohl-miscgear-yokeox",
+        "to": "kethira-sohl-miscgear-yokeox"
     },
     {
         "from": "sohl-sohl-mysticalability-alch",

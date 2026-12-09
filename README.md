@@ -12,7 +12,8 @@ HârnWorld setting. However, none of the documentation of any of those items are
 to effectively play using this module, you will need to purchase the
 [HarnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF, available from Kelestia.com.
 
-The **Gear** compendium holds armor, clothing, weapons, projectiles, containers and coin,
+The **Gear** compendium holds armor, clothing, weapons, projectiles, containers and
+miscellaneous gear such as food, tools, instruments, jewelry and coin,
 the gear the pregenerated characters carry among it, and the **Mysteries**
 compendium holds the mystical abilities, Alchemy and Fate among them. Drag an item from either compendium onto a character
 sheet to give it to that character.

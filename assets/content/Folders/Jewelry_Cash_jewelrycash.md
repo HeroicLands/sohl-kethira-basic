@@ -5,4 +5,4 @@ type: folder
 data: {parent: miscgear, color: "#DAA520"}
 ---
 
-Groups the Cash folder, in Misc Gear.
+Groups the Cash and Jewelry folders, in Misc Gear.

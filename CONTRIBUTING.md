@@ -100,13 +100,14 @@ Every script a person runs is listed here. Most are thin wrappers of one `packag
 
 ## Kethira items
 
-The gear (armor, clothing, weapons, projectiles, containers and coin) and the
-Alchemy and Fate mystical abilities are this package's own items. Each is
-a note under `assets/content/` that declares its `type` and `shortcode`; its
-`data.kind` says what sort of item it is, and its `data.pack` places it in the
-**Gear** or **Mysteries** compendium. A character names one by its local
-address, `<type>-<shortcode>`, such as `weapongear-haxe`. Attributes and
-standard skills belong to SoHL and keep their `sohl-sohl-` addresses.
+The gear (armor, clothing, weapons, projectiles, containers and miscellaneous
+gear, coin included) and the Alchemy and Fate mystical abilities are this
+package's own items. Each is a note under `assets/content/` that declares its
+`type` and `shortcode`; its `data.kind` says what sort of item it is, and its
+`data.pack` places it in the **Gear** or **Mysteries** compendium. A character
+names one by its local address, `<type>-<shortcode>`, such as
+`weapongear-haxe`. Attributes and standard skills belong to SoHL and keep their
+`sohl-sohl-` addresses.
 
 ### Adapted from Song of Heroic Lands
 
@@ -149,7 +150,17 @@ when it fits on one line of 99 characters and a block mapping otherwise.
 Every other line, the whole `sohl:` block included, is copied unchanged. The
 `kind` follows from the item's type, and for armor and miscellaneous gear from
 its source `packFolder`; a combination the importer has no kind for stops the
-import naming the note, and gets its kind added to the importer's table.
+import naming the note. For miscellaneous gear, the fix is to add the source
+`packFolder` to the importer's `MISC_GEAR_FOLDERS`, since every miscellaneous
+gear folder has the one kind `miscgear`; for any other type, it is to add the
+kind to the importer's `KINDS`.
+
+The importer writes no folder notes, and a `packFolder` with no folder note fails
+the compile. Before importing, check that each `packFolder` the folder's notes
+name has its folder note in `assets/content/Folders/`, and the folder note of each
+`parent` up the chain. For each one missing, copy SoHL's note of the same file name
+from `assets/content/Folders/` at the source commit, unchanged. A folder note
+already in Kethira stays as it is.
 
 `node --test utils/sohl-gear.test.mjs` compares every note whose type and
 shortcode match a note of the catalog with that source note, and fails on any

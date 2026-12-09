@@ -44,7 +44,14 @@ const KINDS = {
  * The gear types imported in full: every source note of the type, and the
  * introduction whose shortcode is the type, has its Kethira note.
  */
-const COMPLETE_TYPES = ["projectilegear", "armorgear", "containergear", "weapongear"];
+const COMPLETE_TYPES = [
+    "projectilegear",
+    "armorgear",
+    "containergear",
+    "weapongear",
+    "miscgear",
+    "concoctiongear",
+];
 
 /**
  * The non-gear items adapted from SoHL: the mystical abilities the address

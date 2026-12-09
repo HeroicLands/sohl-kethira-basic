@@ -63,15 +63,40 @@ const KINDS = {
     containergear: () => "container",
     weapongear: () => "weapon",
     armorgear: (packFolder) => ({ armorarmor: "armor", clothing: "clothing" })[packFolder],
-    miscgear: (packFolder) => ({ cash: "miscgear" })[packFolder],
+    miscgear: (packFolder) => (MISC_GEAR_FOLDERS.includes(packFolder) ? "miscgear" : undefined),
 };
+
+/** The `packFolder`s of miscellaneous gear, each of kind `miscgear`, the item kinds' one term for it. */
+const MISC_GEAR_FOLDERS = [
+    "cash",
+    "cooking",
+    "expedition",
+    "food",
+    "furniture",
+    "instruments",
+    "jewelry",
+    "lighting",
+    "music",
+    "natural",
+    "religious",
+    "scribe",
+    "spirits",
+    "stone",
+    "tack",
+    "textile",
+];
 
 function kindOf(fm, where) {
     const kind = KINDS[fm.type]?.(fm.data?.packFolder);
-    if (!kind)
+    if (!kind) {
+        const remedy =
+            fm.type === "miscgear" ?
+                "add the packFolder to MISC_GEAR_FOLDERS"
+            :   "add a kind for it to KINDS";
         throw new Error(
-            `${where}: no kind for type ${fm.type} in packFolder ${fm.data?.packFolder}; add one to KINDS`,
+            `${where}: no kind for type ${fm.type} in packFolder ${fm.data?.packFolder}; ${remedy}`,
         );
+    }
     return kind;
 }
 
