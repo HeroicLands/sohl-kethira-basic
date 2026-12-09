@@ -1,5 +1,32 @@
 # sohl-kethira-basic
 
+## 0.6.1
+
+Two characters, the Bandit Leader and Koris al Syndalr, now list their eye color as gray, matching the spelling used in every other appearance field.
+
+**Compendiums**
+
+- A new Gear compendium holds the armor, clothing, weapons, arrows, containers and coin the pregenerated characters and bandits carry.
+- The Mysteries compendium adds the Alchemy and Fate mystical abilities.
+- The pregenerated characters' and bandits' gear and Fate come from this module's compendiums.
+- The Gear compendium holds every armor and clothing piece from Song of Heroic Lands, so any armor or clothing in the catalog can be dragged onto a sheet.
+- An Armor reference page lists the armor and clothing in the compendium.
+- The Gear compendium holds every piece of miscellaneous gear from Song of Heroic Lands, from cooking and expedition gear to food, instruments, jewelry and tack, so any of it can be dragged onto a sheet.
+- The Gear compendium sorts miscellaneous gear into its own folders: Cooking, Expedition, Food, Furniture, Instruments, Jewelry and Cash, Lighting, Music, Natural, Religious, Scribe, Spirits, Stone, Tack and Textile.
+- A Miscellaneous Gear reference page lists the gear in every group except Furniture, whose five items appear on no reference page, and a Concoctions reference page holds sections for simples, potions and elixirs.
+- The Gear compendium holds every projectile from Song of Heroic Lands: arrows, bolts, blowgun darts, sling stones, lead bullets and siege shot, so ammunition beyond the broad arrows can be dragged onto a sheet.
+- A Projectiles reference page lists each projectile with its value, weight and description.
+- The Gear compendium holds every weapon and container from Song of Heroic Lands, so any weapon or container in the catalog can be dragged onto a sheet.
+- Weapons and Containers reference pages list the weapons and containers in the compendium.
+
+**Characters**
+
+- Elýsè and Kôris show consistent ages, builds, skin, hair and eye colors in their character data and Appearance tables.
+
+**Before you upgrade**
+
+- Requires SoHL 0.8.9 or later.
+
 ## 0.6.0
 
 ### Minor Changes
