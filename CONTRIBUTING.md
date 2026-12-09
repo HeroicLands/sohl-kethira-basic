@@ -136,10 +136,15 @@ address pair is added to `utils/item-addresses.json`. The import changes only
 these things:
 
 - an empty `aliases` list is dropped from `name`;
-- `data` becomes a block mapping that starts with the item's `kind`, prefixes
-  `icon` with `sohl-none-icon-`, and ends with `pack: gear`;
+- `data` starts with the item's `kind`, prefixes `icon` with `sohl-none-icon-`,
+  and ends with `pack: gear`;
 - an item's body becomes its `description` followed by the line pointing to the
   HârnMaster Kethira book.
+
+After writing, the importer runs `package-build format --write` on every file it
+wrote, through the installed `package-build` command, so `data` is a flow mapping
+when it fits on one line of 99 characters and a block mapping otherwise.
+`npm run format:check` passes on what it writes, with no separate format step.
 
 Every other line, the whole `sohl:` block included, is copied unchanged. The
 `kind` follows from the item's type, and for armor and miscellaneous gear from

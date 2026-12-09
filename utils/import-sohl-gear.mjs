@@ -21,26 +21,34 @@
  * An item note keeps its source text except for these changes:
  *
  * - an empty `aliases` list is dropped from `name`;
- * - `data` becomes a block mapping that starts with the item's `kind`, prefixes
- *   `icon` with `sohl-none-icon-`, keeps every other key and value, and ends
- *   with `pack: gear`;
+ * - `data` starts with the item's `kind`, prefixes `icon` with
+ *   `sohl-none-icon-`, keeps every other key and value, and ends with
+ *   `pack: gear`;
  * - the body becomes the `description` followed by the line pointing to the
  *   HârnMaster Kethira book.
  *
  * An introduction keeps its source text except for the empty `aliases` list.
+ * After writing, the importer runs `package-build format --write` on every file
+ * it wrote, so `data` is a flow mapping when it fits on one line of 99 characters
+ * and a block mapping otherwise, and `package-build format` passes on the output.
  * `utils/sohl-gear.test.mjs` holds every imported note to exactly these changes.
  */
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { inCatalog, readSource, splitNote } from "./sohl-source.mjs";
 
-const yaml = createRequire(import.meta.resolve("@heroiclands/package-build/package.json"))("yaml");
+const PACKAGE_JSON = import.meta.resolve("@heroiclands/package-build/package.json");
+const yaml = createRequire(PACKAGE_JSON)("yaml");
 
 const SOURCE_ROOT = "assets/content/";
 const TARGET_ROOT = "assets/content/Gear";
 const MAP_FILE = "utils/item-addresses.json";
+
+/** The most paths one formatter run takes, which keeps its command line under every platform's limit. */
+const FORMAT_BATCH = 200;
 
 export const BOOK_LINE =
     "Please see _HârnMaster and the World of Kethira_ documentation for more information.";
@@ -76,7 +84,7 @@ function nameLine(line, where) {
     return trimmed;
 }
 
-/** Rewrites a flow-mapping `data` line as the Kethira block mapping. */
+/** Rewrites a flow-mapping `data` line as the Kethira block mapping, which the formatter then lays out. */
 function dataLines(line, kind, where) {
     const data = yaml.parse(line).data;
     if (!data || typeof data !== "object" || Array.isArray(data))
@@ -94,7 +102,10 @@ function dataLines(line, kind, where) {
     return lines;
 }
 
-/** The Kethira note for one source note of the catalog. */
+/**
+ * The Kethira note for one source note of the catalog, with `data` as a block
+ * mapping; `formatFiles` lays it out once it is written.
+ */
 export function importNote(text, where) {
     const { frontmatter, body } = splitNote(text, where);
     const fm = yaml.parse(frontmatter);
@@ -115,6 +126,39 @@ export function importNote(text, where) {
     if (typeof fm.description !== "string" || !fm.description || fm.description.includes("\n"))
         throw new Error(`${where}: description is not one line`);
     return `---\n${out.join("\n")}\n---\n\n${fm.description}\n\n${BOOK_LINE}\n`;
+}
+
+/** The installed `package-build` command, as the script its `bin` entry names. */
+function packageBuildBin() {
+    const manifestFile = fileURLToPath(PACKAGE_JSON);
+    const bin = JSON.parse(fs.readFileSync(manifestFile, "utf8")).bin;
+    const entry = typeof bin === "string" ? bin : bin?.["package-build"];
+    const script = entry && path.resolve(path.dirname(manifestFile), entry);
+    if (!script || !fs.existsSync(script))
+        throw new Error(
+            `cannot find the package-build command in ${manifestFile}; run npm ci to install it`,
+        );
+    return script;
+}
+
+/**
+ * Runs `package-build format --write` on `files`, `FORMAT_BATCH` paths per run,
+ * and throws naming the failed run when the formatter exits non-zero.
+ */
+export function formatFiles(files) {
+    const script = packageBuildBin();
+    for (let start = 0; start < files.length; start += FORMAT_BATCH) {
+        const batch = files.slice(start, start + FORMAT_BATCH);
+        try {
+            execFileSync(process.execPath, [script, "format", "--write", ...batch], {
+                stdio: ["ignore", "inherit", "inherit"],
+            });
+        } catch (error) {
+            throw new Error(
+                `package-build format --write failed on ${batch.length} file(s) from ${batch[0]}: ${error.message}`,
+            );
+        }
+    }
 }
 
 /** The Kethira notes by `<type>-<shortcode>`, so a re-import lands on the note it replaces. */
@@ -159,12 +203,14 @@ function main(folder) {
     const pairs = new Map(
         JSON.parse(fs.readFileSync(MAP_FILE, "utf8")).map(({ from, to }) => [from, to]),
     );
+    const written = [];
     for (const { path: source, text, fm } of notes) {
         const target =
             local.get(`${fm.type}-${fm.shortcode}`) ??
             path.join(TARGET_ROOT, source.slice(SOURCE_ROOT.length));
         fs.mkdirSync(path.dirname(target), { recursive: true });
         fs.writeFileSync(target, importNote(text, source));
+        written.push(target);
         if (fm.type !== "doc")
             pairs.set(
                 `sohl-sohl-${fm.type}-${fm.shortcode}`,
@@ -179,6 +225,7 @@ function main(folder) {
         )
         .map(([from, to]) => ({ from, to }));
     fs.writeFileSync(MAP_FILE, `${JSON.stringify(map, null, 4)}\n`);
+    formatFiles([...written, MAP_FILE]);
     console.log(`${prefix}: ${notes.length} notes imported`);
 }
 

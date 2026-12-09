@@ -1324,20 +1324,460 @@
         "to": "kethira-sohl-armorgear-wxcvtunic"
     },
     {
+        "from": "sohl-sohl-containergear-alembcu1g",
+        "to": "kethira-sohl-containergear-alembcu1g"
+    },
+    {
+        "from": "sohl-sohl-containergear-alembcu5g",
+        "to": "kethira-sohl-containergear-alembcu5g"
+    },
+    {
+        "from": "sohl-sohl-containergear-alembgl1g",
+        "to": "kethira-sohl-containergear-alembgl1g"
+    },
+    {
+        "from": "sohl-sohl-containergear-alembgl1p",
+        "to": "kethira-sohl-containergear-alembgl1p"
+    },
+    {
+        "from": "sohl-sohl-containergear-aludelew",
+        "to": "kethira-sohl-containergear-aludelew"
+    },
+    {
+        "from": "sohl-sohl-containergear-aludelgl",
+        "to": "kethira-sohl-containergear-aludelgl"
+    },
+    {
+        "from": "sohl-sohl-containergear-amphoracer15",
+        "to": "kethira-sohl-containergear-amphoracer15"
+    },
+    {
+        "from": "sohl-sohl-containergear-ampoule1",
+        "to": "kethira-sohl-containergear-ampoule1"
+    },
+    {
+        "from": "sohl-sohl-containergear-ampoule2",
+        "to": "kethira-sohl-containergear-ampoule2"
+    },
+    {
+        "from": "sohl-sohl-containergear-arrowbag",
+        "to": "kethira-sohl-containergear-arrowbag"
+    },
+    {
+        "from": "sohl-sohl-containergear-backbaglgl",
+        "to": "kethira-sohl-containergear-backbaglgl"
+    },
+    {
+        "from": "sohl-sohl-containergear-backbagmed",
+        "to": "kethira-sohl-containergear-backbagmed"
+    },
+    {
         "from": "sohl-sohl-containergear-backpk",
         "to": "kethira-sohl-containergear-backpk"
+    },
+    {
+        "from": "sohl-sohl-containergear-backpkcvs",
+        "to": "kethira-sohl-containergear-backpkcvs"
+    },
+    {
+        "from": "sohl-sohl-containergear-backpkwc",
+        "to": "kethira-sohl-containergear-backpkwc"
+    },
+    {
+        "from": "sohl-sohl-containergear-backpkwck",
+        "to": "kethira-sohl-containergear-backpkwck"
+    },
+    {
+        "from": "sohl-sohl-containergear-bagleather15",
+        "to": "kethira-sohl-containergear-bagleather15"
+    },
+    {
+        "from": "sohl-sohl-containergear-barrel10gal",
+        "to": "kethira-sohl-containergear-barrel10gal"
+    },
+    {
+        "from": "sohl-sohl-containergear-barrel50gal",
+        "to": "kethira-sohl-containergear-barrel50gal"
+    },
+    {
+        "from": "sohl-sohl-containergear-beakergllg",
+        "to": "kethira-sohl-containergear-beakergllg"
+    },
+    {
+        "from": "sohl-sohl-containergear-beakerglsm",
+        "to": "kethira-sohl-containergear-beakerglsm"
     },
     {
         "from": "sohl-sohl-containergear-beltpouchl3",
         "to": "kethira-sohl-containergear-beltpouchl3"
     },
     {
+        "from": "sohl-sohl-containergear-bglgcvs",
+        "to": "kethira-sohl-containergear-bglgcvs"
+    },
+    {
+        "from": "sohl-sohl-containergear-bgsmcvs",
+        "to": "kethira-sohl-containergear-bgsmcvs"
+    },
+    {
+        "from": "sohl-sohl-containergear-bkcasetrv",
+        "to": "kethira-sohl-containergear-bkcasetrv"
+    },
+    {
+        "from": "sohl-sohl-containergear-bktlrg",
+        "to": "kethira-sohl-containergear-bktlrg"
+    },
+    {
+        "from": "sohl-sohl-containergear-bottlecer2pt",
+        "to": "kethira-sohl-containergear-bottlecer2pt"
+    },
+    {
+        "from": "sohl-sohl-containergear-bottleglas",
+        "to": "kethira-sohl-containergear-bottleglas"
+    },
+    {
+        "from": "sohl-sohl-containergear-bottleglas2",
+        "to": "kethira-sohl-containergear-bottleglas2"
+    },
+    {
+        "from": "sohl-sohl-containergear-bottleglas3",
+        "to": "kethira-sohl-containergear-bottleglas3"
+    },
+    {
+        "from": "sohl-sohl-containergear-boxcerlid",
+        "to": "kethira-sohl-containergear-boxcerlid"
+    },
+    {
+        "from": "sohl-sohl-containergear-boxwood",
+        "to": "kethira-sohl-containergear-boxwood"
+    },
+    {
+        "from": "sohl-sohl-containergear-bpchlg",
+        "to": "kethira-sohl-containergear-bpchlg"
+    },
+    {
         "from": "sohl-sohl-containergear-bpchmd",
         "to": "kethira-sohl-containergear-bpchmd"
     },
     {
+        "from": "sohl-sohl-containergear-bpchmdslk",
+        "to": "kethira-sohl-containergear-bpchmdslk"
+    },
+    {
+        "from": "sohl-sohl-containergear-bpchsmslk",
+        "to": "kethira-sohl-containergear-bpchsmslk"
+    },
+    {
+        "from": "sohl-sohl-containergear-bucketcopp",
+        "to": "kethira-sohl-containergear-bucketcopp"
+    },
+    {
+        "from": "sohl-sohl-containergear-bucketleat",
+        "to": "kethira-sohl-containergear-bucketleat"
+    },
+    {
+        "from": "sohl-sohl-containergear-bucketwood3",
+        "to": "kethira-sohl-containergear-bucketwood3"
+    },
+    {
+        "from": "sohl-sohl-containergear-cabinet",
+        "to": "kethira-sohl-containergear-cabinet"
+    },
+    {
+        "from": "sohl-sohl-containergear-cantmetal",
+        "to": "kethira-sohl-containergear-cantmetal"
+    },
+    {
+        "from": "sohl-sohl-containergear-cantpot",
+        "to": "kethira-sohl-containergear-cantpot"
+    },
+    {
+        "from": "sohl-sohl-containergear-cantwood",
+        "to": "kethira-sohl-containergear-cantwood"
+    },
+    {
+        "from": "sohl-sohl-containergear-carryframe",
+        "to": "kethira-sohl-containergear-carryframe"
+    },
+    {
+        "from": "sohl-sohl-containergear-cauldronir",
+        "to": "kethira-sohl-containergear-cauldronir"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwdlg",
+        "to": "kethira-sohl-containergear-chestwdlg"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwdsm",
+        "to": "kethira-sohl-containergear-chestwdsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwklg",
+        "to": "kethira-sohl-containergear-chestwklg"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwkmd",
+        "to": "kethira-sohl-containergear-chestwkmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwksm",
+        "to": "kethira-sohl-containergear-chestwksm"
+    },
+    {
+        "from": "sohl-sohl-containergear-chestwood",
+        "to": "kethira-sohl-containergear-chestwood"
+    },
+    {
+        "from": "sohl-sohl-containergear-cofferlw",
+        "to": "kethira-sohl-containergear-cofferlw"
+    },
+    {
+        "from": "sohl-sohl-containergear-cofferwood",
+        "to": "kethira-sohl-containergear-cofferwood"
+    },
+    {
+        "from": "sohl-sohl-containergear-cookingpot",
+        "to": "kethira-sohl-containergear-cookingpot"
+    },
+    {
+        "from": "sohl-sohl-containergear-cruciblemd",
+        "to": "kethira-sohl-containergear-cruciblemd"
+    },
+    {
+        "from": "sohl-sohl-containergear-cruciblesm",
+        "to": "kethira-sohl-containergear-cruciblesm"
+    },
+    {
+        "from": "sohl-sohl-containergear-flaskmetal",
+        "to": "kethira-sohl-containergear-flaskmetal"
+    },
+    {
+        "from": "sohl-sohl-containergear-flskgls1p",
+        "to": "kethira-sohl-containergear-flskgls1p"
+    },
+    {
+        "from": "sohl-sohl-containergear-inkwellcop",
+        "to": "kethira-sohl-containergear-inkwellcop"
+    },
+    {
+        "from": "sohl-sohl-containergear-inkwellgla",
+        "to": "kethira-sohl-containergear-inkwellgla"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarglass1pt",
+        "to": "kethira-sohl-containergear-jarglass1pt"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarglassla",
+        "to": "kethira-sohl-containergear-jarglassla"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarglasssm",
+        "to": "kethira-sohl-containergear-jarglasssm"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarliddedl",
+        "to": "kethira-sohl-containergear-jarliddedl"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarliddedm",
+        "to": "kethira-sohl-containergear-jarliddedm"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarliddeds",
+        "to": "kethira-sohl-containergear-jarliddeds"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarointmen",
+        "to": "kethira-sohl-containergear-jarointmen"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarointmen2",
+        "to": "kethira-sohl-containergear-jarointmen2"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarointmen3",
+        "to": "kethira-sohl-containergear-jarointmen3"
+    },
+    {
+        "from": "sohl-sohl-containergear-jarointmen4",
+        "to": "kethira-sohl-containergear-jarointmen4"
+    },
+    {
+        "from": "sohl-sohl-containergear-jugcer1gal",
+        "to": "kethira-sohl-containergear-jugcer1gal"
+    },
+    {
+        "from": "sohl-sohl-containergear-lampglass",
+        "to": "kethira-sohl-containergear-lampglass"
+    },
+    {
+        "from": "sohl-sohl-containergear-lanternmet",
+        "to": "kethira-sohl-containergear-lanternmet"
+    },
+    {
+        "from": "sohl-sohl-containergear-lockboxiblg",
+        "to": "kethira-sohl-containergear-lockboxiblg"
+    },
+    {
+        "from": "sohl-sohl-containergear-lockboxibsm",
+        "to": "kethira-sohl-containergear-lockboxibsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-lockboxlar",
+        "to": "kethira-sohl-containergear-lockboxlar"
+    },
+    {
+        "from": "sohl-sohl-containergear-lockboxsma",
+        "to": "kethira-sohl-containergear-lockboxsma"
+    },
+    {
+        "from": "sohl-sohl-containergear-papercasel",
+        "to": "kethira-sohl-containergear-papercasel"
+    },
+    {
+        "from": "sohl-sohl-containergear-paychestir",
+        "to": "kethira-sohl-containergear-paychestir"
+    },
+    {
+        "from": "sohl-sohl-containergear-polecarry",
+        "to": "kethira-sohl-containergear-polecarry"
+    },
+    {
+        "from": "sohl-sohl-containergear-potcer2qt",
+        "to": "kethira-sohl-containergear-potcer2qt"
+    },
+    {
+        "from": "sohl-sohl-containergear-potcooking",
+        "to": "kethira-sohl-containergear-potcooking"
+    },
+    {
+        "from": "sohl-sohl-containergear-potcooking2",
+        "to": "kethira-sohl-containergear-potcooking2"
+    },
+    {
+        "from": "sohl-sohl-containergear-pouchbuckram",
+        "to": "kethira-sohl-containergear-pouchbuckram"
+    },
+    {
+        "from": "sohl-sohl-containergear-pursesilk",
+        "to": "kethira-sohl-containergear-pursesilk"
+    },
+    {
+        "from": "sohl-sohl-containergear-quiverlgsh",
+        "to": "kethira-sohl-containergear-quiverlgsh"
+    },
+    {
         "from": "sohl-sohl-containergear-quiversmsh",
         "to": "kethira-sohl-containergear-quiversmsh"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackcanvas20",
+        "to": "kethira-sohl-containergear-sackcanvas20"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackcanvas50",
+        "to": "kethira-sohl-containergear-sackcanvas50"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackltlg",
+        "to": "kethira-sohl-containergear-sackltlg"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackltmd",
+        "to": "kethira-sohl-containergear-sackltmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackltsm",
+        "to": "kethira-sohl-containergear-sackltsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackwclg",
+        "to": "kethira-sohl-containergear-sackwclg"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackwcmd",
+        "to": "kethira-sohl-containergear-sackwcmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-sackwcsm",
+        "to": "kethira-sohl-containergear-sackwcsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchcvlg",
+        "to": "kethira-sohl-containergear-satchcvlg"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchcvmd",
+        "to": "kethira-sohl-containergear-satchcvmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchcvsm",
+        "to": "kethira-sohl-containergear-satchcvsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchltlg",
+        "to": "kethira-sohl-containergear-satchltlg"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchltmd",
+        "to": "kethira-sohl-containergear-satchltmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchltsm",
+        "to": "kethira-sohl-containergear-satchltsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchwclg",
+        "to": "kethira-sohl-containergear-satchwclg"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchwcmd",
+        "to": "kethira-sohl-containergear-satchwcmd"
+    },
+    {
+        "from": "sohl-sohl-containergear-satchwcsm",
+        "to": "kethira-sohl-containergear-satchwcsm"
+    },
+    {
+        "from": "sohl-sohl-containergear-trunklw",
+        "to": "kethira-sohl-containergear-trunklw"
+    },
+    {
+        "from": "sohl-sohl-containergear-trunkwood",
+        "to": "kethira-sohl-containergear-trunkwood"
+    },
+    {
+        "from": "sohl-sohl-containergear-urncer5gal",
+        "to": "kethira-sohl-containergear-urncer5gal"
+    },
+    {
+        "from": "sohl-sohl-containergear-vasecer",
+        "to": "kethira-sohl-containergear-vasecer"
+    },
+    {
+        "from": "sohl-sohl-containergear-vialglassl",
+        "to": "kethira-sohl-containergear-vialglassl"
+    },
+    {
+        "from": "sohl-sohl-containergear-vialglassm",
+        "to": "kethira-sohl-containergear-vialglassm"
+    },
+    {
+        "from": "sohl-sohl-containergear-vialglasss",
+        "to": "kethira-sohl-containergear-vialglasss"
+    },
+    {
+        "from": "sohl-sohl-containergear-wrapleath",
+        "to": "kethira-sohl-containergear-wrapleath"
+    },
+    {
+        "from": "sohl-sohl-containergear-wrapwaxcv",
+        "to": "kethira-sohl-containergear-wrapwaxcv"
+    },
+    {
+        "from": "sohl-sohl-containergear-wtrskin",
+        "to": "kethira-sohl-containergear-wtrskin"
     },
     {
         "from": "sohl-sohl-miscgear-gldcrwn",
@@ -1432,24 +1872,144 @@
         "to": "kethira-sohl-projectilegear-stnsge"
     },
     {
+        "from": "sohl-sohl-weapongear-ballsta",
+        "to": "kethira-sohl-weapongear-ballsta"
+    },
+    {
+        "from": "sohl-sohl-weapongear-barjav",
+        "to": "kethira-sohl-weapongear-barjav"
+    },
+    {
+        "from": "sohl-sohl-weapongear-batlswd",
+        "to": "kethira-sohl-weapongear-batlswd"
+    },
+    {
         "from": "sohl-sohl-weapongear-baxe",
         "to": "kethira-sohl-weapongear-baxe"
+    },
+    {
+        "from": "sohl-sohl-weapongear-bcfl",
+        "to": "kethira-sohl-weapongear-bcfl"
+    },
+    {
+        "from": "sohl-sohl-weapongear-bklr",
+        "to": "kethira-sohl-weapongear-bklr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-bodjav",
+        "to": "kethira-sohl-weapongear-bodjav"
     },
     {
         "from": "sohl-sohl-weapongear-brdswd",
         "to": "kethira-sohl-weapongear-brdswd"
     },
     {
+        "from": "sohl-sohl-weapongear-bstdswd",
+        "to": "kethira-sohl-weapongear-bstdswd"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw100",
+        "to": "kethira-sohl-weapongear-cbw100"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw120",
+        "to": "kethira-sohl-weapongear-cbw120"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw140",
+        "to": "kethira-sohl-weapongear-cbw140"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw40",
+        "to": "kethira-sohl-weapongear-cbw40"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw60",
+        "to": "kethira-sohl-weapongear-cbw60"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cbw80",
+        "to": "kethira-sohl-weapongear-cbw80"
+    },
+    {
+        "from": "sohl-sohl-weapongear-ccxbw200",
+        "to": "kethira-sohl-weapongear-ccxbw200"
+    },
+    {
+        "from": "sohl-sohl-weapongear-ccxbw300",
+        "to": "kethira-sohl-weapongear-ccxbw300"
+    },
+    {
+        "from": "sohl-sohl-weapongear-cdgl",
+        "to": "kethira-sohl-weapongear-cdgl"
+    },
+    {
         "from": "sohl-sohl-weapongear-clb",
         "to": "kethira-sohl-weapongear-clb"
+    },
+    {
+        "from": "sohl-sohl-weapongear-clbimp",
+        "to": "kethira-sohl-weapongear-clbimp"
+    },
+    {
+        "from": "sohl-sohl-weapongear-clblg",
+        "to": "kethira-sohl-weapongear-clblg"
+    },
+    {
+        "from": "sohl-sohl-weapongear-crwbr",
+        "to": "kethira-sohl-weapongear-crwbr"
     },
     {
         "from": "sohl-sohl-weapongear-dgr",
         "to": "kethira-sohl-weapongear-dgr"
     },
     {
+        "from": "sohl-sohl-weapongear-estc",
+        "to": "kethira-sohl-weapongear-estc"
+    },
+    {
+        "from": "sohl-sohl-weapongear-falcn",
+        "to": "kethira-sohl-weapongear-falcn"
+    },
+    {
+        "from": "sohl-sohl-weapongear-falcstra",
+        "to": "kethira-sohl-weapongear-falcstra"
+    },
+    {
+        "from": "sohl-sohl-weapongear-flch",
+        "to": "kethira-sohl-weapongear-flch"
+    },
+    {
+        "from": "sohl-sohl-weapongear-glv",
+        "to": "kethira-sohl-weapongear-glv"
+    },
+    {
+        "from": "sohl-sohl-weapongear-grnfl",
+        "to": "kethira-sohl-weapongear-grnfl"
+    },
+    {
         "from": "sohl-sohl-weapongear-haxe",
         "to": "kethira-sohl-weapongear-haxe"
+    },
+    {
+        "from": "sohl-sohl-weapongear-hcht",
+        "to": "kethira-sohl-weapongear-hcht"
+    },
+    {
+        "from": "sohl-sohl-weapongear-jpole",
+        "to": "kethira-sohl-weapongear-jpole"
+    },
+    {
+        "from": "sohl-sohl-weapongear-kish",
+        "to": "kethira-sohl-weapongear-kish"
+    },
+    {
+        "from": "sohl-sohl-weapongear-kni",
+        "to": "kethira-sohl-weapongear-kni"
+    },
+    {
+        "from": "sohl-sohl-weapongear-knsh",
+        "to": "kethira-sohl-weapongear-knsh"
     },
     {
         "from": "sohl-sohl-weapongear-lbw100",
@@ -1460,19 +2020,183 @@
         "to": "kethira-sohl-weapongear-lbw125"
     },
     {
+        "from": "sohl-sohl-weapongear-lbw150",
+        "to": "kethira-sohl-weapongear-lbw150"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lbw175",
+        "to": "kethira-sohl-weapongear-lbw175"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lbw50",
+        "to": "kethira-sohl-weapongear-lbw50"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lbw75",
+        "to": "kethira-sohl-weapongear-lbw75"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lkni",
+        "to": "kethira-sohl-weapongear-lkni"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lnc",
+        "to": "kethira-sohl-weapongear-lnc"
+    },
+    {
+        "from": "sohl-sohl-weapongear-lstf",
+        "to": "kethira-sohl-weapongear-lstf"
+    },
+    {
+        "from": "sohl-sohl-weapongear-maul",
+        "to": "kethira-sohl-weapongear-maul"
+    },
+    {
+        "from": "sohl-sohl-weapongear-mgstr",
+        "to": "kethira-sohl-weapongear-mgstr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-net",
+        "to": "kethira-sohl-weapongear-net"
+    },
+    {
+        "from": "sohl-sohl-weapongear-onagr",
+        "to": "kethira-sohl-weapongear-onagr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-paxe",
+        "to": "kethira-sohl-weapongear-paxe"
+    },
+    {
+        "from": "sohl-sohl-weapongear-pfrk",
+        "to": "kethira-sohl-weapongear-pfrk"
+    },
+    {
+        "from": "sohl-sohl-weapongear-pike",
+        "to": "kethira-sohl-weapongear-pike"
+    },
+    {
+        "from": "sohl-sohl-weapongear-pkaxe",
+        "to": "kethira-sohl-weapongear-pkaxe"
+    },
+    {
         "from": "sohl-sohl-weapongear-rndsh",
         "to": "kethira-sohl-weapongear-rndsh"
+    },
+    {
+        "from": "sohl-sohl-weapongear-rwhp",
+        "to": "kethira-sohl-weapongear-rwhp"
+    },
+    {
+        "from": "sohl-sohl-weapongear-scmtr",
+        "to": "kethira-sohl-weapongear-scmtr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-shkn",
+        "to": "kethira-sohl-weapongear-shkn"
+    },
+    {
+        "from": "sohl-sohl-weapongear-shrkn",
+        "to": "kethira-sohl-weapongear-shrkn"
     },
     {
         "from": "sohl-sohl-weapongear-shrtswd",
         "to": "kethira-sohl-weapongear-shrtswd"
     },
     {
+        "from": "sohl-sohl-weapongear-skl",
+        "to": "kethira-sohl-weapongear-skl"
+    },
+    {
+        "from": "sohl-sohl-weapongear-slghmr",
+        "to": "kethira-sohl-weapongear-slghmr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-slng",
+        "to": "kethira-sohl-weapongear-slng"
+    },
+    {
+        "from": "sohl-sohl-weapongear-slngsht",
+        "to": "kethira-sohl-weapongear-slngsht"
+    },
+    {
+        "from": "sohl-sohl-weapongear-slngstf",
+        "to": "kethira-sohl-weapongear-slngstf"
+    },
+    {
         "from": "sohl-sohl-weapongear-spr",
         "to": "kethira-sohl-weapongear-spr"
     },
     {
+        "from": "sohl-sohl-weapongear-sprngld",
+        "to": "kethira-sohl-weapongear-sprngld"
+    },
+    {
+        "from": "sohl-sohl-weapongear-stf",
+        "to": "kethira-sohl-weapongear-stf"
+    },
+    {
+        "from": "sohl-sohl-weapongear-stk",
+        "to": "kethira-sohl-weapongear-stk"
+    },
+    {
+        "from": "sohl-sohl-weapongear-stlmce",
+        "to": "kethira-sohl-weapongear-stlmce"
+    },
+    {
         "from": "sohl-sohl-weapongear-taburi",
         "to": "kethira-sohl-weapongear-taburi"
+    },
+    {
+        "from": "sohl-sohl-weapongear-trebch",
+        "to": "kethira-sohl-weapongear-trebch"
+    },
+    {
+        "from": "sohl-sohl-weapongear-tri",
+        "to": "kethira-sohl-weapongear-tri"
+    },
+    {
+        "from": "sohl-sohl-weapongear-trunch",
+        "to": "kethira-sohl-weapongear-trunch"
+    },
+    {
+        "from": "sohl-sohl-weapongear-twhp",
+        "to": "kethira-sohl-weapongear-twhp"
+    },
+    {
+        "from": "sohl-sohl-weapongear-twrsh",
+        "to": "kethira-sohl-weapongear-twrsh"
+    },
+    {
+        "from": "sohl-sohl-weapongear-waxe",
+        "to": "kethira-sohl-weapongear-waxe"
+    },
+    {
+        "from": "sohl-sohl-weapongear-wcxbw120",
+        "to": "kethira-sohl-weapongear-wcxbw120"
+    },
+    {
+        "from": "sohl-sohl-weapongear-wcxbw160",
+        "to": "kethira-sohl-weapongear-wcxbw160"
+    },
+    {
+        "from": "sohl-sohl-weapongear-wcxbw80",
+        "to": "kethira-sohl-weapongear-wcxbw80"
+    },
+    {
+        "from": "sohl-sohl-weapongear-wdmce",
+        "to": "kethira-sohl-weapongear-wdmce"
+    },
+    {
+        "from": "sohl-sohl-weapongear-wfl",
+        "to": "kethira-sohl-weapongear-wfl"
+    },
+    {
+        "from": "sohl-sohl-weapongear-whmr",
+        "to": "kethira-sohl-weapongear-whmr"
+    },
+    {
+        "from": "sohl-sohl-weapongear-whp",
+        "to": "kethira-sohl-weapongear-whp"
     }
 ]
